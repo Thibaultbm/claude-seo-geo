@@ -35,6 +35,7 @@ The requirements every indexable page must meet, whatever its type. Each page sk
 | C-25 | No em dashes or en dashes | 0 | em_dashes | The most recognizable AI-writing tell |
 | C-26 | Speed and weight | HTML under 1.5 MB, DOM under 1500 elements, no mixed content; Core Web Vitals from PageSpeed when available | html_size, dom_size, mixed_content (manual for Core Web Vitals) | Ranking and crawl factor |
 | C-27 | Reachable and unique in the site | 3+ inbound internal links, within 3 clicks of the homepage, no internal link pointing to a redirect, no other page with the same title, H1 or target terms | site_crawl.py (weak inbound, depth, links to redirects, duplicates, cannibalization) | Discovery, authority flow, and one page per intent |
+| C-28 | Found the day it is published | the URL is in the sitemap with no manual step (the sitemap is generated from the content, seo-sitemap SMP-00), linked from its hub, category or a related page, pushed through IndexNow, returns 200 with no noindex and a self-referencing canonical | site_crawl.py "indexable pages missing from the sitemap", sitemap_audit.py --crawl | A page no sitemap lists and no page links to waits weeks for discovery, or never comes |
 
 ## How a page skill uses this file
 

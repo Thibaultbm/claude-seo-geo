@@ -18,6 +18,12 @@
       "prompt": "Our sitemap has an XSL stylesheet and since Chrome updated there is a red banner saying the site uses XSLT which will soon be removed. What should we do?",
       "expected_output": "An answer that recommends removing the stylesheet entirely: delete the xml-stylesheet instruction from every sitemap file, delete the XSL and any xslt-polyfill file, and keep the raw XML pretty-printed (identical to xmllint --format, one element per line, two-space indentation). It explains the banner (Chrome removes native XSLT on 17 November 2026), notes that robots ignored the stylesheet so nothing changes for them, does not suggest a polyfill or any HTML layer, and checks the result with sitemap_audit.py (no stylesheet or script finding) and Search Console (Success, same URL count).",
       "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Build the sitemap for our Next.js site. Pages are created every week from our back office (blog posts and city pages stored in Postgres).",
+      "expected_output": "An answer that builds the generator, not a static file: app/sitemap.ts (or generateSitemaps per language or section) querying the published, indexable pages from the database with lastmod from updated_at and a revalidate cache, so every new page enters the sitemap and every deleted, unpublished or noindexed page leaves it with no manual step (SMP-00). It does not write a sitemap.xml into public/. It wires IndexNow to the publish event, keeps the format rules (pretty-printed raw XML, no priority or changefreq), and proves the result with the self-update test (publish a test page, see it appear; unpublish it, see it leave) and with site_crawl.py --out crawl.json then sitemap_audit.py --crawl crawl.json (no indexable page missing).",
+      "files": []
     }
   ]
 }

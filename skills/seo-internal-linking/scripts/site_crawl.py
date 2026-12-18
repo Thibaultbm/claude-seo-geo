@@ -12,6 +12,8 @@ noindex, word count, internal links with anchors, and dates. Then reports:
   - indexability: noindexed or canonicalized pages that receive internal links,
     sitemap URLs that are not 200, noindex, redirected or canonicalized away
   - orphans: sitemap URLs the crawl never reached through links
+  - missing from the sitemap: indexable 200 pages reached by links but absent
+    from every sitemap (the sign of a static sitemap that new pages never enter)
   - depth: click-depth distribution, indexable pages deeper than 3 clicks
   - weak pages: indexable pages with fewer than 3 inbound internal links
   - duplicates: identical titles, meta descriptions and H1, missing ones
@@ -375,6 +377,12 @@ def main():
         elif r.get("canonical_other"):
             sm_bad.append({"url": x, "issue": "canonical to " + r["canonical"]})
 
+    # Indexable pages reached by links but absent from every sitemap: the sign
+    # of a sitemap written once by hand instead of generated from the content.
+    sm_set = set(sm_norm) | {norm(x, args.include_params) for x in sm_norm}
+    not_in_sitemap = sorted(u for u, r in indexable.items()
+                            if r.get("status") == 200 and u not in sm_set) if sm_urls else []
+
     # Freshness
     this_year = datetime.date.today().year
     stale = []
@@ -397,6 +405,7 @@ def main():
         "sitemap_urls": len(sm_urls),
         "errors": errors, "broken_links": broken, "links_to_redirects": to_redirect, "redirect_chains": chains,
         "linked_non_indexable": linked_noindex, "sitemap_non_indexable": sm_bad,
+        "indexable_not_in_sitemap": not_in_sitemap,
         "orphans": orphans if not truncated else [], "orphans_unreliable": truncated,
         "depth_distribution": {str(k): v for k, v in sorted(depth_dist.items(), key=lambda kv: (kv[0] is None, kv[0]))},
         "deep_pages": deep, "weak_inbound": weak, "thin_pages": thin,
@@ -435,6 +444,11 @@ def main():
     section("Redirect chains (2+ hops)", chains, lambda r: "{} {} hops {} => {}".format(r["url"], r["hops"], r["codes"], r["final"]))
     section("Linked pages that are noindex or canonicalized away", linked_noindex, lambda r: "{} ({}, {} inbound)".format(r["url"], r["reason"], r["inbound"]))
     section("Sitemap URLs that should not be there", sm_bad, lambda r: "{} ({})".format(r["url"], r["issue"]))
+    if not sm_urls:
+        L.append("\n## BLOCKER: no sitemap found (robots.txt Sitemap: line or /sitemap.xml)")
+    else:
+        section("BLOCKER if any: indexable pages missing from the sitemap (the sitemap is not generated from the content)",
+                not_in_sitemap, lambda r: r)
     if truncated:
         L.append("\n## Orphans: not computed, the crawl hit --max-pages; raise it to cover the site")
     else:

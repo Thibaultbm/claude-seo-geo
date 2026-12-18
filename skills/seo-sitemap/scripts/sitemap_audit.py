@@ -9,13 +9,17 @@ Usage:
   python3 sitemap_audit.py https://example.com            (reads robots.txt, falls back to /sitemap.xml)
   python3 sitemap_audit.py https://example.com/sitemap.xml --json report.json --max-children 200
   python3 sitemap_audit.py --format public/sitemap.xml       (rewrites a local file, pretty-printed)
+  python3 sitemap_audit.py https://example.com --crawl crawl.json
+      (crawl.json from seo-internal-linking/scripts/site_crawl.py --out: every indexable page
+       reached by links must be in the sitemap; a missing page means the sitemap is static)
 
 Checks:
   people   pretty-printed like `xmllint --format` (one element per line, two-space indentation,
            no blank lines, no trailing spaces), no xml-stylesheet, no script, no comment
   robots   status, content type, size and URL limits, sitemap index and segmentation,
            duplicates, other hosts, http URLs, lastmod coverage and honesty,
-           priority and changefreq (ignored by Google), hreflang weight, URLs per language
+           priority and changefreq (ignored by Google), hreflang weight, URLs per language,
+           completeness against a crawl (--crawl): indexable pages missing from the sitemap
 """
 
 import argparse
@@ -148,6 +152,7 @@ def analyse_urlset(url, xml, size):
     sections = collections.Counter(first_segment(urlparse(l).path) for l in locs)
     return {
         "url": url,
+        "locs": locs,
         "bytes": size,
         "urls": len(locs),
         "duplicates": len(locs) - len(set(locs)),
@@ -204,6 +209,29 @@ def audit(start, max_children):
     return report
 
 
+def norm_url(u):
+    p = urlparse(u.strip())
+    path = p.path or "/"
+    if path != "/" and path.endswith("/"):
+        path = path[:-1]
+    return "{}://{}{}".format(p.scheme, (p.hostname or "").lower(), path)
+
+
+def completeness(r, crawl_file):
+    """Indexable 200 pages found by the crawl but absent from every sitemap file."""
+    with open(crawl_file, encoding="utf-8") as fh:
+        crawl = json.load(fh)
+    in_sitemap = {norm_url(l) for f in r["files"] for l in f.get("locs", [])}
+    missing = []
+    for pg in crawl.get("pages", []):
+        if pg.get("status") != 200 or not pg.get("html", True) or pg.get("noindex") or pg.get("canonical_other"):
+            continue
+        u = norm_url(pg.get("final") or pg.get("url", ""))
+        if u not in in_sitemap and u not in missing:
+            missing.append(u)
+    return {"crawl_indexable_checked": True, "missing_from_sitemap": sorted(missing)}
+
+
 def findings(r):
     F = []
     def add(level, who, text):
@@ -252,6 +280,14 @@ def findings(r):
         langs = f["per_language"]
         if len(langs) > 1 and len(set(langs.values())) > 1:
             add("FIX", "robots", "URLs per language differ in {}: {}. Find the pages missing in some languages (seo-technical, Step 2).".format(f["url"], langs))
+    comp = r.get("completeness")
+    if comp and comp["missing_from_sitemap"]:
+        miss = comp["missing_from_sitemap"]
+        idx = r.get("index") or {}
+        partial = idx and idx.get("read", 0) < idx.get("children", 0)
+        add("WATCH" if partial else "BLOCKER", "robots", "{} indexable page(s) reached by links are missing from the sitemap, e.g. {}. The sitemap is not generated from the content: new pages never enter it. Generate it from the CMS, database or route list at each request or build (SMP-00).{}".format(
+            len(miss), ", ".join(miss[:3]),
+            " Only {read} of {children} child sitemaps were read: raise --max-children before concluding.".format(**idx) if partial else ""))
     if r.get("index") is None and total >= 500:
         add("FIX", "robots", "One single file for {} URLs: split by section and language under a sitemap index, so Search Console reports indexation per template and each file stays readable.".format(total))
     return F
@@ -263,6 +299,7 @@ def main():
     ap.add_argument("--format", action="store_true", help="pretty-print the local sitemap file given as url, in place")
     ap.add_argument("--max-children", type=int, default=100)
     ap.add_argument("--json", help="write the full report to this file")
+    ap.add_argument("--crawl", help="crawl.json from site_crawl.py --out: flag indexable pages missing from the sitemap")
     a = ap.parse_args()
     if a.format:
         with open(a.url, encoding="utf-8") as fh:
@@ -273,6 +310,8 @@ def main():
         print("{}: {} lines, {}".format(a.url, new.count("\n"), "unchanged" if new == src else "reformatted"))
         return 0
     r = audit(a.url, a.max_children)
+    if a.crawl and not r.get("error"):
+        r["completeness"] = completeness(r, a.crawl)
     F = findings(r)
     print("=" * 70)
     print("SITEMAP AUDIT  {}".format(r["sitemap"]))
@@ -298,6 +337,11 @@ def main():
         print("\n  people view {}: pretty {}  lines {}  stylesheet {}  script {}".format(
             p["file"], p.get("pretty"), p.get("lines"), p.get("stylesheet"), p.get("script")))
     print("  HTML sitemap page (optional): {}".format(r.get("html_sitemap") or "not found"))
+    if r.get("completeness"):
+        print("  completeness vs crawl: {} indexable page(s) missing from the sitemap".format(
+            len(r["completeness"]["missing_from_sitemap"])))
+    else:
+        print("  completeness vs crawl: not checked (add --crawl crawl.json from site_crawl.py)")
     print("\nFINDINGS")
     if not F:
         print("  none: pretty-printed for people, clean for robots")
