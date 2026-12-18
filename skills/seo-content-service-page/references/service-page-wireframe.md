@@ -180,6 +180,7 @@ For a local single-location business whose page is the business itself, replace 
 
 ## Pre-publish checklist (feeds the acceptance test)
 
+- [ ] Discovery (C-28): the live URL appears in the sitemap without anyone editing a file (the sitemap is generated from the content), the page is linked from its hub or category, IndexNow was pinged, it returns 200 with no noindex and a self-referencing canonical
 - [ ] One service, one intent, one primary keyword (SVC-01)
 - [ ] All 9 blocks present, in order
 - [ ] Word count meets or beats the competitor median from page_benchmark.py (SVC-09, C-08)

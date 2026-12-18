@@ -96,13 +96,14 @@ robots.txt:
 
 Sitemap.xml:
 
+- Generated from the content, never a file written once: the sitemap is built at each request or deploy from the CMS, database or route list, so a new page enters it and a removed, redirected or noindexed page leaves it with no human step. A static sitemap.xml shipped by an agent or a developer is valid on day one and wrong after the first new page. Check it with `site_crawl.py` (section "indexable pages missing from the sitemap") or `sitemap_audit.py --crawl crawl.json`; generators per stack in the seo-sitemap skill (SMP-00).
 - Hard size limit: 50,000 URLs and 50 MB uncompressed per sitemap file. Google rejects an oversized file entirely, not just the overflow, so every URL in it loses sitemap discovery at once. Above the limit, split into child sitemaps under a sitemap index (an index can list up to 50,000 sitemaps, and index files can be submitted per subsection on very large sites) (https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps).
 - Segment by content type (sitemap-pages.xml, sitemap-posts.xml, sitemap-products.xml) under one index. Why: GSC reports coverage per sitemap, so segmentation reveals which template fails to get indexed. Segmentation also keeps each file safely under the 50,000 URL cap.
 - Multilingual sites: every language lists the same pages. Count the URLs in each language's sitemap (or per hreflang language when one sitemap holds them all): the counts must be equal, and a gap always means a problem to find. Usual causes: pages created in one or two languages and never translated or duplicated into the others (common after a CMS import, or when new landing pages ship in the main languages first), an old redirect or a stray noindex hiding a page that exists in one language, a broken hreflang group. To list the missing pages, group the URLs by their hreflang alternates: every group must carry every language. Fix by creating the missing translations, never by deleting the extra pages; a page that must exist in some languages only (a local offer, a market-specific legal page) is written down as an exception. scripts/seo_audit.py prints the URL count per language and warns on any gap (field rule: a 17-language site ranged from 1596 to 1604 URLs per sitemap, 7 product pages existed in 2 languages only, one glossary entry in 11, 3 pages were hidden by redirects left over from the migration).
 - Elegant for people too: every sitemap file is pretty-printed raw XML (one element per line, two-space indentation, identical to `xmllint --format`), never a single minified line, and never dressed with an XSL stylesheet, a script or an HTML layer. Formatter, element order and audit script live in the seo-sitemap skill.
 - Keep lastmod honest: update it only when content meaningfully changes. Google states it ignores lastmod when it is uniformly fresh or inaccurate.
 - Do not ping Google's sitemap endpoint: deprecated in June 2023, it returns 404. Submit through GSC and the robots.txt Sitemap: line (https://developers.google.com/search/blog/2023/06/sitemaps-lastmod-ping).
-- Set up IndexNow for Bing: instant push of new and updated URLs, built into many CMS plugins and Cloudflare. Bing is a primary gateway into ChatGPT search, which makes Bing Webmaster Tools standard equipment in 2026 (https://yoast.com/chatgpt-search/).
+- Set up IndexNow for Bing: instant push of new and updated URLs, built into many CMS plugins and Cloudflare. Wire it to the publish event (CMS hook, deploy step, the script that creates the pages), not to a manual action: every page created, updated or deleted sends its URL with the key file hosted at the root (https://www.indexnow.org/documentation). Bing is a primary gateway into ChatGPT search, which makes Bing Webmaster Tools standard equipment in 2026 (https://yoast.com/chatgpt-search/).
 
 Discovery for ultra-fresh topics: when the site publishes time-sensitive news, add a dedicated News sitemap plus an RSS or Atom feed so Google can pick up items within minutes; an RSS feed is also the fastest way to source breaking topics worth covering. This channel only fits genuinely fresh, newsworthy content, not the evergreen archive.
 
@@ -241,10 +242,10 @@ For anything beyond spot checks, run the bundled audit script from the seo-geo-a
 | Indexed to submitted ratio | 75%+ healthy; below 50% investigate first | Field heuristic from 115+ agency audits |
 | Request Indexing quota | Reserve the ~10-12 daily inspections for money pages | Field rule |
 | 404s with traffic or links | 301 to closest equivalent, never blanket to home | Official guidance plus field rule |
-| Sitemap | Declared in robots.txt, segmented by type, honest lastmod, no Google ping (dead since 2023) | Official |
+| Sitemap | Generated from the content (new pages in, removed pages out, no manual step), declared in robots.txt, segmented by type, honest lastmod, no Google ping (dead since 2023) | Official |
 | Sitemap readability | Pretty-printed raw XML, identical to `xmllint --format`; no stylesheet, script or HTML layer (seo-sitemap) | Field rule |
 | Sitemap size | Max 50,000 URLs and 50 MB uncompressed per file; above that, child sitemaps under a sitemap index, or Google rejects the whole file | Official |
-| IndexNow | Implemented (Bing is a gateway to ChatGPT search) | Sourced (yoast.com/chatgpt-search/) |
+| IndexNow | Implemented and fired automatically on every publish, update and deletion (Bing is a gateway to ChatGPT search) | Sourced (yoast.com/chatgpt-search/) |
 | noindex plus Disallow on one URL | Never | Official crawler logic |
 | LCP, INP, CLS | Under 2.5 s, under 200 ms, under 0.1 at p75 | Official (web.dev) |
 | PageSpeed score | 75+ desktop floor; judge mobile first (80-90% of traffic) | Field heuristic |
@@ -311,7 +312,7 @@ Severity rubric:
 | Severity | Definition | Examples |
 |---|---|---|
 | Critical | Content cannot be crawled, indexed, or seen by AI engines | Disallow: /, client-side-only content, noindex on money pages, active hack |
-| Important | Indexed but leaking performance | Failed INP, missing 301s, hreflang conflicts, 3 MB images |
+| Important | Indexed but leaking performance | Failed INP, missing 301s, hreflang conflicts, 3 MB images, a static sitemap that new pages never enter |
 | Maintenance | Works but fragile or wasteful | Unsegmented sitemap, dishonest lastmod, missing IndexNow |
 
 Every claim carries its evidence (the URL tested and the raw value observed), and every number is labeled official, measured, or field heuristic.

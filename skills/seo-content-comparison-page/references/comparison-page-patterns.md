@@ -219,6 +219,7 @@ Rules: name names, use a concrete situation rather than an adjective, put a numb
 
 The manual half of the Phase 4 acceptance test; the scripts cover the rest.
 
+- [ ] Discovery (C-28): the live URL appears in the sitemap without anyone editing a file (the sitemap is generated from the content), the page is linked from its hub or category, IndexNow was pinged, it returns 200 with no noindex and a self-referencing canonical
 - [ ] Verdict in the first 100 words, naming who each option suits (CMP-04)
 - [ ] Real HTML table, 6 to 12 criteria, identical order for every option (CMP-05)
 - [ ] Criteria chosen before scoring, from buyer decision factors (CMP-06)

@@ -257,6 +257,7 @@ Re-run the Phase 2 commands on the live or staged URLs. The finish line: TEMPLAT
 - [ ] No term above 2.5% density (the audit flags it; above 7% is stuffing) (C-11)
 - [ ] First external source linked in the intro; 3-5 total; gov, media, or study only; followed; zero competitors (BLOG-09)
 - [ ] 3-5 visible internal links to commercial pages (BLOG-10)
+- [ ] Discovery (C-28): the live URL appears in the sitemap without anyone editing a file (the sitemap is generated from the content), the page is linked from its hub or category, IndexNow was pinged, it returns 200 with no noindex and a self-referencing canonical
 - [ ] Every H2 section self-contained (no "as seen above") (BLOG-06)
 - [ ] FAQ = 3 real People Also Ask questions (BLOG-12)
 - [ ] Article template carries a capture popup: 30% scroll AND 15 s of visible reading, 2 shows per 7 days, silent 7 days after a close, never after a conversion or on `utm_medium=email` visits, native `<dialog>`, analytics event, markup at the end of the body

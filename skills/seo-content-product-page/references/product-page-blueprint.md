@@ -78,6 +78,7 @@ Merchant enrollment: https://chatgpt.com/merchants.
 
 ## Pre-publish checklist
 
+- [ ] Discovery (C-28): the live URL appears in the sitemap without anyone editing a file (the sitemap is generated from the content), the page is linked from its hub or category, IndexNow was pinged, it returns 200 with no noindex and a self-referencing canonical
 - [ ] Description 150-200+ words, unique, benefits first
 - [ ] All photos real, alt text set
 - [ ] Stars + average + count beside the H1, platform and date read when third-party
