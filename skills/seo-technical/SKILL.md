@@ -11,7 +11,7 @@ metadata:
 
 Technical SEO decides whether content can be fetched, parsed, indexed, and trusted by Google, Bing, and AI answer engines (ChatGPT, Claude, Perplexity, Gemini). In 2026 the discipline split in two: Googlebot renders JavaScript and tolerates slow pages, AI crawlers do neither. Treat the raw HTML response as the product.
 
-Work in this order: indexation, rendering, speed. A fast page that is not indexed earns nothing. An indexed page whose content only appears after client-side JavaScript runs is invisible to every AI engine except Google's. Every threshold below is labeled either official or measured (with a source URL) or field heuristic from 115+ agency audits.
+Work in this order: indexation, rendering, speed. A fast page that is not indexed earns nothing. An indexed page whose content only appears after client-side JavaScript runs is invisible to every AI engine except Google's. Every threshold below is labeled either official or measured (with a source URL) or field heuristic from 1100+ agency audits.
 
 ## Company knowledge first (Obsidian)
 
@@ -50,7 +50,7 @@ Before any recommendation, confirm both:
 1. Google Search Console is verified (domain property preferred) and you can actually open it.
 2. GA4, or an equivalent analytics tool, is installed and collecting.
 
-Field finding from 115+ agency audits: a large share of audited sites had neither installed, or had them installed with nobody able to access the accounts. Without GSC you cannot see coverage, queries, or manual actions, and every later step degrades into guessing. Set both up first, then add Bing Webmaster Tools: it imports GSC properties in a few clicks and matters in 2026 because Bing's index feeds ChatGPT search (https://yoast.com/chatgpt-search/).
+Field finding from 1100+ agency audits: a large share of audited sites had neither installed, or had them installed with nobody able to access the accounts. Without GSC you cannot see coverage, queries, or manual actions, and every later step degrades into guessing. Set both up first, then add Bing Webmaster Tools: it imports GSC properties in a few clicks and matters in 2026 because Bing's index feeds ChatGPT search (https://yoast.com/chatgpt-search/).
 
 **Check the tags PAGE BY PAGE, not once on the homepage.** "Analytics is installed" is a site-wide claim that is wrong more often than not: the tag goes into one template and never into the others, so the blog measures nothing while the homepage does. The bundled collector reports it per page and names the gaps:
 
@@ -79,8 +79,8 @@ In GSC, open Indexing > Pages and compute the ratio of indexed to submitted page
 Then act on the gaps:
 
 - Priority pages not indexed: inspect each with the URL Inspection tool, fix the reported cause, then click Request Indexing. The quota is roughly 10 to 12 requests per day per property, so spend it on money pages, not the archive.
-- Bulk indexation, not page by page: ignore the "index 10 URLs per day" ritual some platforms (Wix and others) push. Manual one-by-one submission scales to nothing. Submit the full sitemap in GSC once and let Google discover every URL from it; reserve manual Request Indexing for a handful of priority pages (field heuristic from 115+ agency audits).
-- Scaled and programmatic pages, the indexation condition: thousands of generated pages (one per city, per combination) only get indexed when each page carries genuinely unique content. The same block copied across all of them is the classic non-indexation cause: Google treats near-duplicate templates as one page and drops the rest. Uniqueness per page is the price of admission for scaled content, not an optimization (field heuristic from 115+ agency audits).
+- Bulk indexation, not page by page: ignore the "index 10 URLs per day" ritual some platforms (Wix and others) push. Manual one-by-one submission scales to nothing. Submit the full sitemap in GSC once and let Google discover every URL from it; reserve manual Request Indexing for a handful of priority pages (field heuristic from 1100+ agency audits).
+- Scaled and programmatic pages, the indexation condition: thousands of generated pages (one per city, per combination) only get indexed when each page carries genuinely unique content. The same block copied across all of them is the classic non-indexation cause: Google treats near-duplicate templates as one page and drops the rest. Uniqueness per page is the price of admission for scaled content, not an optimization (field heuristic from 1100+ agency audits).
 - 404s with history: any URL that previously earned traffic or backlinks and now returns 404 gets a 301 to the closest equivalent page. Never blanket-redirect everything to the homepage: Google treats irrelevant mass redirects as soft 404s.
 - Orphan pages: target zero. Detection and fixes belong to the seo-internal-linking skill.
 
@@ -149,12 +149,12 @@ Stack verdicts:
 
 | Stack | Content in raw HTML | Verdict |
 |---|---|---|
-| WordPress, Shopify, Webflow | Yes | Hold up at volume (field experience, 115+ audits) |
+| WordPress, Shopify, Webflow | Yes | Hold up at volume (field experience, 1100+ audits) |
 | Next.js, Nuxt, Astro, SvelteKit with SSR/SSG enabled | Yes | Fine, but verify template by template: hybrid apps regress silently |
 | React, Vue, Angular client-side SPA | No | Invisible to every AI engine; prerender or rebuild |
 | Framer, Lovable, Base44, Bolt, and similar AI builders | Mixed and moving | Field experience: unstable for SEO at scale (rendering, redirects, sitemap control), and the platforms change their rendering defaults between releases; fetch the HTML before judging, then use the seo-ai-site-builders skill for the conversion |
 
-Inside a stable CMS, the theme still decides the technical floor. Pick a lean, SEO-oriented e-commerce theme (clean markup, no JavaScript bloat, content in raw HTML, fast Core Web Vitals out of the box) over a heavy multi-purpose one: on Shopify, for example, the gap between a performance-focused theme and a bloated one shows up directly in LCP. Choose the domain on the same logic: for a French local business, a .fr signals geography to Google and tends to earn a better local click-through than a .com (field heuristic from 115+ agency audits). Settle the domain before launch, since changing it later means a full migration (Step 7).
+Inside a stable CMS, the theme still decides the technical floor. Pick a lean, SEO-oriented e-commerce theme (clean markup, no JavaScript bloat, content in raw HTML, fast Core Web Vitals out of the box) over a heavy multi-purpose one: on Shopify, for example, the gap between a performance-focused theme and a bloated one shows up directly in LCP. Choose the domain on the same logic: for a French local business, a .fr signals geography to Google and tends to earn a better local click-through than a .com (field heuristic from 1100+ agency audits). Settle the domain before launch, since changing it later means a full migration (Step 7).
 
 ### Step 4: Speed and Core Web Vitals
 
@@ -183,7 +183,7 @@ Canonicals (the e-commerce deduplication tool):
 - Faceted navigation, sort parameters, and session IDs multiply URLs. Point every variant at the clean URL with rel=canonical.
 - A canonical is a hint, not a directive: Google ignores canonicals contradicted by stronger signals (internal links and sitemaps pointing at variants). Align all signals on the clean URL.
 - Every page self-canonicalizes. It costs nothing and absorbs parameter pollution.
-- Quick win, the homepage canonical: many sites set canonicals on every inner page but leave the homepage without one, even though it is the most linked URL and the one that collects the most parameter and tracking variants. Add a self-referencing canonical on the home page; it is a two-minute fix with outsized cleanup value (field heuristic from 115+ agency audits).
+- Quick win, the homepage canonical: many sites set canonicals on every inner page but leave the homepage without one, even though it is the most linked URL and the one that collects the most parameter and tracking variants. Add a self-referencing canonical on the home page; it is a two-minute fix with outsized cleanup value (field heuristic from 1100+ agency audits).
 
 hreflang (international versions):
 
@@ -202,7 +202,7 @@ hreflang (international versions):
 
 ### Step 7: Migrations (when applicable)
 
-Migrations destroy more rankings than algorithm updates do (field observation across 115+ audits). Operating rule: it is easy to break rankings and very hard to build them.
+Migrations destroy more rankings than algorithm updates do (field observation across 1100+ audits). Operating rule: it is easy to break rankings and very hard to build them.
 
 1. Keep the same domain if humanly possible, and change one thing at a time: domain, URL structure, design, or content. Stacking all four into one launch makes any later diagnosis impossible.
 2. Freeze a full URL inventory before launch: GSC performance export (16 months), GSC coverage, the sitemap, and a full crawl. The menu is not the site; only the export catches the long tail.
@@ -239,7 +239,7 @@ For anything beyond spot checks, run the bundled audit script from the seo-geo-a
 | Check | Target | Basis |
 |---|---|---|
 | GSC, GA4, Bing Webmaster Tools | Installed, verified, accessible | Field rule; the most common audit failure |
-| Indexed to submitted ratio | 75%+ healthy; below 50% investigate first | Field heuristic from 115+ agency audits |
+| Indexed to submitted ratio | 75%+ healthy; below 50% investigate first | Field heuristic from 1100+ agency audits |
 | Request Indexing quota | Reserve the ~10-12 daily inspections for money pages | Field rule |
 | 404s with traffic or links | 301 to closest equivalent, never blanket to home | Official guidance plus field rule |
 | Sitemap | Generated from the content (new pages in, removed pages out, no manual step), declared in robots.txt, segmented by type, honest lastmod, no Google ping (dead since 2023) | Official |
@@ -345,4 +345,4 @@ Every claim carries its evidence (the URL tested and the raw value observed), an
 - Googlebot and Google-Extended documentation: https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers
 - DOM size: https://developer.chrome.com/docs/lighthouse/performance/dom-size
 - PageSpeed Insights, free web interface, no API key: https://pagespeed.web.dev
-- Field heuristics: 115+ agency audits, labeled as such throughout
+- Field heuristics: 1100+ agency audits, labeled as such throughout

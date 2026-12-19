@@ -11,7 +11,7 @@ metadata:
 
 A product page (PDP) has two jobs: win the transactional query ("buy X", "X price", the product name) in Google, and be the page an AI assistant quotes when it recommends where to buy. Most PDPs fail both the same way: the manufacturer description every reseller also publishes, supplier photos, a price and reviews injected by JavaScript, a rating buried at the bottom, and markup that contradicts the page. Nothing on the page is unique, so Google picks a stronger domain and the assistant fills the gaps from a competitor.
 
-This skill runs the four phases of the page skill standard (`docs/page-skill-standard.md`): spec, audit, benchmark, build. Rules come from 115+ real agency audits (labeled field heuristics) combined with sourced 2026 practices (labeled measured or documented, with the source).
+This skill runs the four phases of the page skill standard (`docs/page-skill-standard.md`): spec, audit, benchmark, build. Rules come from 1100+ real agency audits (labeled field heuristics) combined with sourced 2026 practices (labeled measured or documented, with the source).
 
 ## Company knowledge first (Obsidian)
 
@@ -49,16 +49,16 @@ Common requirements C-01 to C-27: skills/seo-geo-audit/references/common-page-sp
 | PDP-02 | Title tag pattern | {Product name} - {Category} \| {Brand}, with the attribute buyers search (material, size, color), unique, about 60 characters (C-01) | title_short, title_long, manual | Standard practice; Google rewrites titles it judges poor (Google title link docs) |
 | PDP-03 | H1 is the product name | Exactly one H1 | h1_missing, h1_multiple | Standard practice (C-03) |
 | PDP-04 | Descriptive slug | /products/{primary-keyword}, descriptive words, hyphens, no SKU codes or internal IDs | url_hygiene, manual | Measured, correlational: 89.78% of pages ChatGPT cites have descriptive slugs vs 81.11% in the comparison set (Ahrefs) |
-| PDP-05 | Handwritten meta description | Benefit + differentiator + one offer fact (shipping or returns), about 150-160 characters (C-02) | meta_missing, meta_short, meta_long, manual | Field heuristic (115+ audits): auto-generated metas repeat the first sentence; offer facts win the click |
-| PDP-06 | Unique description, benefits first | 150-200 words minimum, exists nowhere else on the web, never the manufacturer boilerplate; a floor, not a target to pad toward | thin_content, manual (exact-sentence search in quotes) | Field heuristic (115+ audits); Google clusters duplicates and shows one version, usually the strongest domain or the brand |
+| PDP-05 | Handwritten meta description | Benefit + differentiator + one offer fact (shipping or returns), about 150-160 characters (C-02) | meta_missing, meta_short, meta_long, manual | Field heuristic (1100+ audits): auto-generated metas repeat the first sentence; offer facts win the click |
+| PDP-06 | Unique description, benefits first | 150-200 words minimum, exists nowhere else on the web, never the manufacturer boilerplate; a floor, not a target to pad toward | thin_content, manual (exact-sentence search in quotes) | Field heuristic (1100+ audits); Google clusters duplicates and shows one version, usually the strongest domain or the brand |
 | PDP-07 | Benefit bullets near the buy box | 3-5 one-line outcomes | manual | Skimmers decide here; assistants lift these lines verbatim |
 | PDP-08 | Spec table | Every measurable attribute, compatibility, materials, care, in an HTML table | section_audit spec_table, any_table | Extraction material for assistants and comparison shopping |
 | PDP-09 | Comparison table vs alternatives | HTML table, this product vs the 2 closest alternatives; rows price, key specs, ideal use case; every competitor fact accurate and sourced | section_audit comparison_table, no_table | The passage format assistants lift for "best X" answers; keeps the comparison on your page instead of a third-party listicle |
-| PDP-10 | FAQ block | 3+ real buyer questions at the bottom, H3 per question, 40-80 word answers, first sentence a standalone fact, text in the HTML | section_audit faq | Field heuristic (115+ audits): long-tail capture, objection handling, AI extraction |
-| PDP-11 | Definitions block | About 5 technical terms from the product, 1-3 sentences each | section_audit definitions | Field heuristic (115+ audits): qualifies non-expert buyers, adds topical depth |
-| PDP-12 | Dated rating with count beside the H1 | Stars + average + review count next to the title, above the fold; for third-party ratings add platform and the date read ("4.6/5, 312 reviews on Trustpilot, read on 2026-10-01") | section_audit rating_summary, manual (position) | Field heuristic (115+ audits): the strongest objection killer, and about 80% of visitors never scroll to a bottom review section; a dated, counted rating is checkable, a bare star row is not |
+| PDP-10 | FAQ block | 3+ real buyer questions at the bottom, H3 per question, 40-80 word answers, first sentence a standalone fact, text in the HTML | section_audit faq | Field heuristic (1100+ audits): long-tail capture, objection handling, AI extraction |
+| PDP-11 | Definitions block | About 5 technical terms from the product, 1-3 sentences each | section_audit definitions | Field heuristic (1100+ audits): qualifies non-expert buyers, adds topical depth |
+| PDP-12 | Dated rating with count beside the H1 | Stars + average + review count next to the title, above the fold; for third-party ratings add platform and the date read ("4.6/5, 312 reviews on Trustpilot, read on 2026-10-01") | section_audit rating_summary, manual (position) | Field heuristic (1100+ audits): the strongest objection killer, and about 80% of visitors never scroll to a bottom review section; a dated, counted rating is checkable, a bare star row is not |
 | PDP-13 | Real reviews in server HTML | 2-3 story-format reviews (first name + situation + problem + result) near the buy box, full list lower, never fabricated, seeded or undisclosed-incentivized | section_audit reviews, manual | Google spam policies and consumer protection law; the source for Review markup and long-tail vocabulary |
-| PDP-14 | Real product photos | Own photos (not supplier stock), multiple angles: front, back, detail, scale or in-use; not AI-generated; alt = product name + distinguishing attribute shown (C-15 for weight and format) | manual (reverse image search), alt_missing, alt_quality | Field heuristic (115+ audits): trust at the moment of payment; supplier photos shared by every reseller are duplicate content and risk Merchant Center disapproval |
+| PDP-14 | Real product photos | Own photos (not supplier stock), multiple angles: front, back, detail, scale or in-use; not AI-generated; alt = product name + distinguishing attribute shown (C-15 for weight and format) | manual (reverse image search), alt_missing, alt_quality | Field heuristic (1100+ audits): trust at the moment of payment; supplier photos shared by every reseller are duplicate content and risk Merchant Center disapproval |
 | PDP-15 | Price as HTML text | Price and currency in the buy box as text in the server HTML, not in an image or injected by JavaScript; identical to the Offer markup | section_audit price_in_text, likely_js_rendered, curl | Measured: major AI crawlers do not execute JavaScript (Vercel); an assistant cannot quote a price it cannot read |
 | PDP-16 | Reassurance facts near the buy button | Payment security, delivery time and cost, returns window, as HTML text, not only icons | section_audit trust_badges, manual | The three live objections at the decision point; machine-readable offer facts the feed also carries |
 | PDP-17 | Availability handled | Stock status visible and mirrored in Offer availability; out of stock stays HTTP 200 and indexable, with alternatives | manual (HTTP status, markup vs page) | Keeps rankings while supply returns; availability contradictions get products dropped from shopping surfaces |
@@ -67,7 +67,7 @@ Common requirements C-01 to C-27: skills/seo-geo-audit/references/common-page-sp
 | PDP-20 | Self-sufficient page in server HTML | Specs, price, shipping, returns, rating, 2-3 reviews, FAQ and comparison all present in the raw HTML (C-21) | likely_js_rendered, render_check.py, curl | The assistant quotes one page, not the site; a missing fact means the product is omitted or the gap is filled from a competitor |
 | PDP-21 | Cross-links | Parent collection, sister products, the supporting blog guide, in the body | section_audit internal_links, no_cta_money | Internal linking and crawl depth (seo-internal-linking) |
 | PDP-22 | Product feed for ChatGPT Shopping | Feed submitted, refreshed, and consistent with the page (price, availability, ratings, Q&A) | manual | Declared data replaces crawling guesswork; the first GEO action for a store (OpenAI commerce spec) |
-| PDP-23 | Video (optional) | Product in use or a video review, with a text summary | section_audit video | Field observation (115+ audits): video outperforms text for conversion where it exists |
+| PDP-23 | Video (optional) | Product in use or a video review, with a text summary | section_audit video | Field observation (1100+ audits): video outperforms text for conversion where it exists |
 | PDP-24 | Size, fit or compatibility guide (optional) | Where the category has a fit or compatibility question | manual | Removes the single biggest return driver in apparel and parts |
 
 How the common rows read on a product page:
@@ -195,7 +195,7 @@ Everything a buyer needs to decide sits in blocks 1-6 above the fold; everything
 
 ### 4.4 FAQ and definitions blocks (PDP-10, PDP-11)
 
-Add both below the main description (field pattern observed on premium e-commerce brands that lead their niches, from 115+ agency audits):
+Add both below the main description (field pattern observed on premium e-commerce brands that lead their niches, from 1100+ agency audits):
 
 | Block | Spec | Purpose |
 |---|---|---|
@@ -208,15 +208,15 @@ Guideline note: do not add FAQPage markup expecting rich results. Google restric
 
 ### 4.5 Images (PDP-14)
 
-Use real photographs of the actual product: multiple angles, one scale or in-use shot. Avoid AI-generated product images on a PDP, even photorealistic ones: buyers detect synthetic imagery at the exact moment they decide to pay (field rule from 115+ agency audits). Compliance note for accuracy: Merchant Center explicitly permits AI-generated images as long as they accurately represent the product and keep the IPTC DigitalSourceType metadata intact (stripping it can trigger disapproval), and Google ships its own generator (Product Studio). The recommendation against them here is a trust and conversion call, not a Google policy requirement.
+Use real photographs of the actual product: multiple angles, one scale or in-use shot. Avoid AI-generated product images on a PDP, even photorealistic ones: buyers detect synthetic imagery at the exact moment they decide to pay (field rule from 1100+ agency audits). Compliance note for accuracy: Merchant Center explicitly permits AI-generated images as long as they accurately represent the product and keep the IPTC DigitalSourceType metadata intact (stripping it can trigger disapproval), and Google ships its own generator (Product Studio). The recommendation against them here is a trust and conversion call, not a Google policy requirement.
 
-Copycat and dropshipping case: photos taken straight from the supplier or manufacturer, the ones every other reseller of the same item also uses, are the duplicate-image equivalent of the duplicate description. Merchant Center expects images that represent your own listing rather than reused stock, so identical supplier photos get the listing disapproved, and a page carrying the same images as fifty competitors gives Google and AI assistants nothing to distinguish it. Shoot the product yourself: own photos are the only fix (field heuristic from 115+ agency audits).
+Copycat and dropshipping case: photos taken straight from the supplier or manufacturer, the ones every other reseller of the same item also uses, are the duplicate-image equivalent of the duplicate description. Merchant Center expects images that represent your own listing rather than reused stock, so identical supplier photos get the listing disapproved, and a page carrying the same images as fifty competitors gives Google and AI assistants nothing to distinguish it. Shoot the product yourself: own photos are the only fix (field heuristic from 1100+ agency audits).
 
 Alt text: product name plus the distinguishing attribute shown. Image weight, format and loading: C-15 and the seo-technical skill.
 
 ### 4.6 Rating and reviews (PDP-12, PDP-13)
 
-Place the star rating and review count next to the product title, above the fold, with the platform and the date read when the rating comes from a third party. The full review list can live lower on the page. Why: reviews are the strongest objection killer, and a rating buried at the bottom is never seen by the 80 percent of visitors who do not scroll that far (field heuristic from 115+ agency audits).
+Place the star rating and review count next to the product title, above the fold, with the platform and the date read when the rating comes from a third party. The full review list can live lower on the page. Why: reviews are the strongest objection killer, and a rating buried at the bottom is never seen by the 80 percent of visitors who do not scroll that far (field heuristic from 1100+ agency audits).
 
 The review format that converts (field heuristic): first name + buyer situation + the problem they had + the result. "Marie, runs a food truck: needed a stove that survives daily transport, two years in it still lights first try." Video reviews outperform written ones where available (field observation from the same audits).
 
@@ -288,19 +288,19 @@ Check the live results page before assigning a query: if it shows guides and lis
 | Discontinued, no substitute | Keep 200 with alternatives for a transition period, then 301 to the parent collection | Avoids dropping users and crawlers on a dead end |
 | Zero traffic, zero backlinks, dead product | 410 or 404 acceptable | Nothing to preserve |
 
-Never return a 404 on a product URL that has rankings, traffic or backlinks: you discard signals that took years to accumulate, and recovery after reinstating the page takes months (field observation from 115+ agency audits).
+Never return a 404 on a product URL that has rankings, traffic or backlinks: you discard signals that took years to accumulate, and recovery after reinstating the page takes months (field observation from 1100+ agency audits).
 
 Variants: give color and size variants one canonical parent unless a specific variant has its own search demand, in which case it earns an indexable URL with unique content (Google product variants guidance).
 
 ## Traffic before conversion micro-optimization
 
-Below about 100 organic visitors per day, spend optimization time on traffic volume, not conversion tweaks (field heuristic from 115+ agency audits). The math: typical e-commerce stores convert in the 2-4 percent range (field observation consistent with public benchmarks), so 30 visitors a day produce about one order a day. No A/B test reaches significance at that volume, and a conversion lift on near-zero traffic is near-zero revenue.
+Below about 100 organic visitors per day, spend optimization time on traffic volume, not conversion tweaks (field heuristic from 1100+ agency audits). The math: typical e-commerce stores convert in the 2-4 percent range (field observation consistent with public benchmarks), so 30 visitors a day produce about one order a day. No A/B test reaches significance at that volume, and a conversion lift on near-zero traffic is near-zero revenue.
 
 What still pays at low traffic: one-off hygiene from this skill (rating at the top, reassurance facts, real photos, the description rewrite), because these are builds, not tests. Then shift effort to more indexable pages (PDPs, collections, blog) and internal links. In the deliverable, this rule sets the priority order of the next actions.
 
 ## Marketplace listings: Amazon and FBA
 
-Amazon is a search engine and a separate market with its own ranking, not a copy of Google. The same on-page audit transposes to an Amazon listing: study the keywords and descriptions the competing listings rank for on Amazon itself, then optimize the listing title, bullets and product description as you would a web PDP, around the terms buyers type on that marketplace (field heuristic from 115+ agency audits). Keep the channel distinct: an Amazon listing and the store's own PDP serve different surfaces and rarely compete with each other. The reusable parts of this skill are the unique benefit-led copy, the buyer-question coverage and the real-photos rule (PDP-06, PDP-10, PDP-14); the platform-specific mechanics (A9 ranking, FBA fulfillment) live outside the scope here. Marketplace listings of the same product are also Phase 3 competitors for the store's own PDP.
+Amazon is a search engine and a separate market with its own ranking, not a copy of Google. The same on-page audit transposes to an Amazon listing: study the keywords and descriptions the competing listings rank for on Amazon itself, then optimize the listing title, bullets and product description as you would a web PDP, around the terms buyers type on that marketplace (field heuristic from 1100+ agency audits). Keep the channel distinct: an Amazon listing and the store's own PDP serve different surfaces and rarely compete with each other. The reusable parts of this skill are the unique benefit-led copy, the buyer-question coverage and the real-photos rule (PDP-06, PDP-10, PDP-14); the platform-specific mechanics (A9 ranking, FBA fulfillment) live outside the scope here. Marketplace listings of the same product are also Phase 3 competitors for the store's own PDP.
 
 ## GEO layer
 
@@ -393,4 +393,4 @@ the information gain chosen)
 - https://developers.google.com/search/docs/appearance/title-link (title rewriting behavior)
 - skills/seo-geo-audit/references/common-page-spec.md (common rows C-01 to C-27) and audit-checklist.md section 15 (finding codes)
 
-All thresholds labeled "field heuristic from 115+ agency audits" come from recurring patterns in real audit work, not from controlled studies. Treat them as strong defaults to adapt, not as guarantees.
+All thresholds labeled "field heuristic from 1100+ agency audits" come from recurring patterns in real audit work, not from controlled studies. Treat them as strong defaults to adapt, not as guarantees.

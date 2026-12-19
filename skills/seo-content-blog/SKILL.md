@@ -9,7 +9,7 @@ metadata:
 
 # SEO Blog Content That Ranks and Gets Cited
 
-A blog article captures informational searches and hands that traffic and authority to the pages that sell; in AI engines it is the passage that gets lifted as the answer. It fails in two ways: text that restates the SERP with the answer buried under context, or good text in a bare template with no author, no dates, no table of contents and no call to action. This skill specifies both layers on a 12-element skeleton (field methodology from 115+ agency audits, layered with 2024-2026 citation research), audits them, benchmarks the pages that rank, and builds the article.
+A blog article captures informational searches and hands that traffic and authority to the pages that sell; in AI engines it is the passage that gets lifted as the answer. It fails in two ways: text that restates the SERP with the answer buried under context, or good text in a bare template with no author, no dates, no table of contents and no call to action. This skill specifies both layers on a 12-element skeleton (field methodology from 1100+ agency audits, layered with 2024-2026 citation research), audits them, benchmarks the pages that rank, and builds the article.
 
 ## Company knowledge first (Obsidian)
 
@@ -48,7 +48,7 @@ Lock the target before reading the spec:
 
 Common requirements C-01 to C-27: skills/seo-geo-audit/references/common-page-spec.md
 
-Every C row applies to the article, the hub and the author page. The rows below are blog-specific; "tightens C-xx" means the row sets the blog value of a common row, which still applies. Thresholds are field heuristics from 115+ agency audits unless marked measured.
+Every C row applies to the article, the hub and the author page. The rows below are blog-specific; "tightens C-xx" means the row sets the blog value of a common row, which still applies. Thresholds are field heuristics from 1100+ agency audits unless marked measured.
 
 **Article text (the 12-element skeleton, detailed in Phase 4)**
 
@@ -185,7 +185,7 @@ Why: Google holds a patent on scoring pages by information gain (US 11,354,342, 
 
 ### Step 1. Draft on the 12-element skeleton
 
-Apply every element. Each one exists because its absence showed up as a recurring loss across 115+ agency audits. Write the body first; write the title and meta description last, they are sharper once the article exists.
+Apply every element. Each one exists because its absence showed up as a recurring loss across 1100+ agency audits. Write the body first; write the title and meta description last, they are sharper once the article exists.
 
 **1. Title tag + meta description (C-01, C-02, BLOG-02).** Title 30-60 characters with the primary keyword near the front, phrased as a reason to click, not a label. When the title carries a year, it is computed from the current date by the template, never typed (BLOG-37). Meta description 120-160 characters, written by hand. Why: beyond roughly 60 characters Google truncates the title; a hand-written description controls the SERP pitch instead of letting Google assemble one from random page text, and the snippet is the first conversion surface of the article.
 
@@ -291,7 +291,7 @@ Every article page must carry a capture popup that opens only once the visitor i
 
 ## Rules and thresholds
 
-Word count (field heuristics from 115+ agency audits, not Google statements), BLOG-03:
+Word count (field heuristics from 1100+ agency audits, not Google statements), BLOG-03:
 
 | Word count | Verdict |
 |---|---|
@@ -317,9 +317,9 @@ Publication cadence (field heuristics):
 | Priority order | Rewrite existing articles that already earn impressions BEFORE creating new ones |
 | Comparative listicles | Refresh every 60-90 days with real changes, an honest dateModified, and a visible date on page (BLOG-27) |
 
-Volume versus cadence: the topic-volume estimate tells you how big the opportunity is and how long it will take to cover; the monthly cadence is the sustainable pace. Size the niche once, then pace against it. The daily cap governs hand-written articles; the 2000-4000 per day figures are programmatic generation, a different lane that lives or dies on per-page uniqueness, not on editorial craft (field heuristics from 115+ agency audits).
+Volume versus cadence: the topic-volume estimate tells you how big the opportunity is and how long it will take to cover; the monthly cadence is the sustainable pace. Size the niche once, then pace against it. The daily cap governs hand-written articles; the 2000-4000 per day figures are programmatic generation, a different lane that lives or dies on per-page uniqueness, not on editorial craft (field heuristics from 1100+ agency audits).
 
-Breaking-news lane: for genuinely time-sensitive topics, the Top stories and News surfaces can index a fresh article within minutes and draw sharp traffic spikes. There is no approval step anymore: Google News inclusion has been automatic for policy-compliant sites since Publisher Center stopped accepting publication submissions in April 2024, and Top stories has not required Google News inclusion since 2019. What earns the surface is news-grade freshness plus a News sitemap and an RSS or Atom feed (see seo-technical). Treat this as a separate lane, not a tactic for evergreen content (field heuristic from 115+ agency audits).
+Breaking-news lane: for genuinely time-sensitive topics, the Top stories and News surfaces can index a fresh article within minutes and draw sharp traffic spikes. There is no approval step anymore: Google News inclusion has been automatic for policy-compliant sites since Publisher Center stopped accepting publication submissions in April 2024, and Top stories has not required Google News inclusion since 2019. What earns the surface is news-grade freshness plus a News sitemap and an RSS or Atom feed (see seo-technical). Treat this as a separate lane, not a tactic for evergreen content (field heuristic from 1100+ agency audits).
 
 Google Discover lane: for most publishers Discover is a bigger organic surface than Google News. It cannot be targeted with keywords; it rewards the same fundamentals plus its documented specifics: large images (1200px+, enabled via max-image-preview:large, BLOG-16), honest non-clickbait titles, E-E-A-T, and topical entity clarity (https://developers.google.com/search/docs/appearance/google-discover). Discover traffic is volatile by design; report it separately and never build a forecast on it.
 
@@ -353,7 +353,7 @@ Media (BLOG-13, BLOG-16, BLOG-36):
 |---|---|---|
 | Video | Embed from YouTube, never upload to your own server | Page weight stays low and the video earns a second surface (YouTube search) plus a multi-channel signal |
 | Images | 3 per article, alt text on all, WebP, 200 KB max | Speed, image SERPs, and machine-readable descriptions |
-| Substack or Medium mirror | Set the syndicated copy to no-index; rank the canonical version on the owned site (a WordPress or similar) | The owned site carries the SEO; the mirror serves the email or follower audience. A crawlable duplicate splits signals and can outrank the original, so de-index the copy (field heuristic from 115+ agency audits) |
+| Substack or Medium mirror | Set the syndicated copy to no-index; rank the canonical version on the owned site (a WordPress or similar) | The owned site carries the SEO; the mirror serves the email or follower audience. A crawlable duplicate splits signals and can outrank the original, so de-index the copy (field heuristic from 1100+ agency audits) |
 
 ## GEO layer
 
@@ -475,4 +475,4 @@ checklist with every line checked)
 - Google, FAQ and HowTo rich result deprecation: https://developers.google.com/search/blog/2023/08/howto-faq-changes
 - Google, title link guidance: https://developers.google.com/search/docs/appearance/title-link
 - Google, Discover documentation: https://developers.google.com/search/docs/appearance/google-discover
-- Word counts, cadence, link counts, source types, image budgets: field heuristics from 115+ agency audits, not Google statements.
+- Word counts, cadence, link counts, source types, image budgets: field heuristics from 1100+ agency audits, not Google statements.

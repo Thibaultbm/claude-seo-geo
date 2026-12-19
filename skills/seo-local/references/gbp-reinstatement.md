@@ -16,7 +16,7 @@ Follow in order. Do not skip the compliance pass: appealing a profile that still
 | Soft suspension | Profile still visible, owner loses management access | Ownership or access anomalies |
 | Hard suspension | Profile removed from Maps and Search | Guideline violations, re-verification failures |
 
-Most frequent triggers seen in the field (field heuristic from 115+ agency audits):
+Most frequent triggers seen in the field (field heuristic from 1100+ agency audits):
 
 - Keywords or city added to the business name
 - Address change, category change, or many edits in a short window

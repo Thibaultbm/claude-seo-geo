@@ -13,7 +13,7 @@ Service pages are where rankings turn into revenue. A blog post attracts readers
 
 This skill runs the four phases of the page skill standard (`docs/page-skill-standard.md`): spec, audit, competitor benchmark, build. Two evidence levels are labeled throughout:
 
-- **Field heuristic**: rules derived from 115+ real agency audits of service-business websites (2024-2026). Consistently observed, not lab-measured.
+- **Field heuristic**: rules derived from 1100+ real agency audits over the last 7 years, service-business websites included. Consistently observed, not lab-measured.
 - **Measured**: claims backed by a published study, a benchmark with its date, or official documentation, with the source.
 
 ## Company knowledge first (Obsidian)
@@ -322,4 +322,4 @@ When the user asks only for an audit, deliver parts 1 to 3 plus the fix list, an
 - Google structured data policies (markup must match visible content): developers.google.com/search/docs/appearance/structured-data/sd-policies (official)
 - FTC Endorsement Guides (testimonials with results): ftc.gov/legal-library/browse/rules/guides-concerning-use-endorsements-testimonials-advertising (official)
 - Sorank benchmark of 14 coaching and training sites, October 2026: seo-content-homepage/references/block-library.md section 5 (measured, one niche, generic lessons)
-- Field heuristics: 115+ real agency audits of service-business websites, 2024-2026 (observational, labeled as such throughout)
+- Field heuristics: 1100+ real agency audits over the last 7 years, service-business websites included (observational, labeled as such throughout)

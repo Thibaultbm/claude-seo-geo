@@ -70,12 +70,12 @@ Why zero tolerance: search engines discover and re-crawl through links; a sitema
 For every blog article, assign the 3-5 money pages it should link to, matched on topic:
 
 - Every article supports at least one commercial page.
-- Every priority money page receives links from at least 3 articles (field heuristic from 115+ agency audits).
+- Every priority money page receives links from at least 3 articles (field heuristic from 1100+ agency audits).
 - Place the links inside the body where the topic naturally touches the offer, not parked in a block at the end.
 
 Why: articles capture informational traffic; the matrix is the mechanism that converts that traffic and authority into commercial rankings.
 
-Plan a retroactive re-linking pass. You cannot link from an article to others that do not exist yet, so a corpus built over time accumulates missing cross-links. Schedule a dedicated pass once a batch is published (and re-run it as the corpus grows) to add the article-to-article links that were impossible to place at writing time. This is a recurring maintenance task, not a one-off (field heuristic from 115+ agency audits).
+Plan a retroactive re-linking pass. You cannot link from an article to others that do not exist yet, so a corpus built over time accumulates missing cross-links. Schedule a dedicated pass once a batch is published (and re-run it as the corpus grows) to add the article-to-article links that were impossible to place at writing time. This is a recurring maintenance task, not a one-off (field heuristic from 1100+ agency audits).
 
 ### Step 4. Fix the anchors
 
@@ -105,7 +105,7 @@ Re-crawl with `scripts/site_crawl.py` and confirm: zero orphans, zero links poin
 
 | Rule | Standard | Why |
 |---|---|---|
-| Links per article | 3-5 internal links toward money pages (field heuristic from 115+ agency audits) | Articles capture informational traffic; links pass that authority to the pages that convert. An article linking only to other articles keeps equity circling in an informational loop that never sells |
+| Links per article | 3-5 internal links toward money pages (field heuristic from 1100+ agency audits) | Articles capture informational traffic; links pass that authority to the pages that convert. An article linking only to other articles keeps equity circling in an informational loop that never sells |
 | Link visibility | Underlined plus a distinct color | A link styled like body text is clicked by no one and is weaker as a navigation signal; internal click-through is a usage signal. If users cannot see it, it does not work |
 | Orphan pages | Zero tolerated | A page with no inbound internal link is rarely crawled, often not indexed, and invisible everywhere, including to AI engines that retrieve through search indexes |
 | Blog location | /blog subfolder, never a subdomain; linked from menu or footer | Authority consolidates on one domain. Google states subdomains and subfolders both work; the subfolder rule is a field heuristic from migration outcomes, where consolidation onto the main domain preceded recoveries |
@@ -120,7 +120,7 @@ Re-crawl with `scripts/site_crawl.py` and confirm: zero orphans, zero links poin
 
 ### Anchor text mix
 
-Target distribution for the inbound anchors of any single page (field heuristic from 115+ agency audits):
+Target distribution for the inbound anchors of any single page (field heuristic from 1100+ agency audits):
 
 | Anchor type | Share | Example for /services/boiler-installation |
 |---|---|---|
@@ -164,7 +164,7 @@ Direction matters: the page you want to rank (the hub or the service page) must 
 
 Distinct from the satellite ARTICLES of an in-site silo above: this is a second, independent website on the same theme, positioned as the reference of the niche (a Wikipedia-plus-comparator hybrid). It lists the actors and subjects of the sector, captures educational and comparison traffic, and links out to the commercial site as the cited example. Treat it as a separate property with its own internal silo, then a controlled set of editorial links pointing to the money site.
 
-- When it earns its keep: competitive niches where the brand site cannot credibly rank as a neutral authority, and where buyers search educational and "best X" comparison queries before they search the brand (field heuristic from 115+ agency audits).
+- When it earns its keep: competitive niches where the brand site cannot credibly rank as a neutral authority, and where buyers search educational and "best X" comparison queries before they search the brand (field heuristic from 1100+ agency audits).
 - Build: neutral domain, sector glossary and actor profiles as the hub, comparison and "best [category]" pages as the converting layer, then descriptive editorial links to the relevant money pages on the brand site (one per natural context, never a sitewide block).
 - Two sites on the same theme do NOT cannibalize each other: they are separate properties, so they occupy two distinct slots in the SERP instead of splitting one page's signals. Cannibalization is a within-site problem (two pages of the same site on the same intent), not a cross-domain one. Anti-cannibalization keyword logic: seo-keyword-research.
 - This is also an off-page lever: a controlled, topically perfect referring domain into the brand site. Plan its links as part of the link profile in seo-backlinks (anchor variation and velocity rules apply there too).
@@ -276,4 +276,4 @@ Every recommendation must name the exact source page, target page, and anchor te
 - Google SEO starter guide, site organization: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
 - Google patent US 7,716,225 (reasonable surfer, link weighting by click probability; updated by US 9,305,099): https://patents.google.com/patent/US7716225B1/en
 - Ahrefs, median age of pages cited by ChatGPT (~500 days): https://ahrefs.com/blog/why-chatgpt-cites-pages/
-- Link counts per article, subfolder preference, anchor distribution, silo sizing, click depth, menu rules: field heuristics from 115+ agency audits, not Google statements. Google's public position is that subdomains and subfolders are both acceptable.
+- Link counts per article, subfolder preference, anchor distribution, silo sizing, click depth, menu rules: field heuristics from 1100+ agency audits, not Google statements. Google's public position is that subdomains and subfolders are both acceptable.

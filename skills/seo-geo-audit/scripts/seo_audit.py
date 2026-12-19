@@ -1679,7 +1679,7 @@ def analyse_page(url, do_images=True):
         "samples": samples,
     }
     # ---- Measurement tags: GA4 and Search Console, page by page ----
-    # Field finding from 115+ agency audits: a large share of sites have no
+    # Field finding from 1100+ agency audits: a large share of sites have no
     # analytics at all, or have it on the homepage only, because the tag was
     # pasted into one template and never into the others. A site that cannot
     # measure cannot be optimized, so the fact is collected on EVERY page

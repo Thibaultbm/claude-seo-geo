@@ -245,4 +245,4 @@ Never deliver a diagnosis without the two numbers that anchor it: clicks lost, a
 - AI Overviews click impact, conservative end, with the branded and non-branded split (Amsive, 700,000 keywords): https://www.amsive.com/insights/seo/google-ai-overviews-new-research-reveals-how-to-navigate-click-drop-off/
 - AI Overviews click impact (Ahrefs): https://ahrefs.com/blog/ai-overviews-reduce-clicks/
 - Zero-click and CTR trend into 2026: https://searchengineland.com/google-ai-overviews-ctr-recovery-study-475566
-- Field heuristics: 115+ agency audits, labeled as such throughout
+- Field heuristics: 1100+ agency audits, labeled as such throughout

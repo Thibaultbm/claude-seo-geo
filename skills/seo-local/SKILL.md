@@ -13,7 +13,7 @@ Local SEO decides who appears when a buyer searches "plumber near me", opens Goo
 
 This skill treats two assets as the "pages" it owns, the **location page** on the site and the **Google Business Profile**, and runs the four-phase standard (spec, audit, benchmark, build) on both, with the review program and the NAP citations as shared requirements. The methodology combines two evidence levels, labeled throughout:
 
-- **Field heuristic**: rules derived from 115+ real agency audits of local and service businesses (2024-2026). Consistently observed, not lab-measured.
+- **Field heuristic**: rules derived from 1100+ real agency audits over the last 7 years, local and service businesses included. Consistently observed, not lab-measured.
 - **Measured**: claims backed by a published study, an industry survey, or official documentation, with the source.
 
 ## Company knowledge first (Obsidian)
@@ -196,7 +196,7 @@ Every plan in this skill hangs on these four levers, in priority order:
 | 3. Regular activity | Posts, photo additions, Q&A, fresh info | GBP-15, GBP-09, GBP-13 | A liveness signal; low direct ranking impact on its own (field heuristic, Step 6) |
 | 4. Linked website strength | The site's authority, local pages, on-page local signals | LOC-01 to LOC-19, CIT | Website signals flow into Maps ranking; the profile and the site feed each other |
 
-Treating reviews as the number one factor is a constant field observation across 115+ audits, consistent with industry surveys; it is not an official Google statement. Google's own documented local ranking factors are relevance, distance, and prominence (measured: Google, see Sources), and reviews feed both relevance and prominence.
+Treating reviews as the number one factor is a constant field observation across 1100+ audits, consistent with industry surveys; it is not an official Google statement. Google's own documented local ranking factors are relevance, distance, and prominence (measured: Google, see Sources), and reviews feed both relevance and prominence.
 
 Order of operations: reviews and completeness move pack positions within weeks; website strength compounds over months; posts alone move almost nothing. Plans that start with posting cadence are treating the cheapest lever first, not the strongest (field heuristic).
 
@@ -244,7 +244,7 @@ Then budget about 1h30 of focused work (field heuristic) and fill every field to
 | Negative, legitimate | Acknowledge the facts, state the fix made, move the conversation offline; factual tone, never argue, no public discounts |
 | Suspected fake | State factually that no record of this customer exists, report it through the profile; never accuse the reviewer |
 
-5. **Encourage detail naturally**: when asking, mention the service and the city ("a quick line about the bathroom renovation we did in Croix-Rousse helps others find us"). Detailed reviews mentioning service and city feed both rankings and AI answers. Keyword hierarchy: keywords the customer writes in their own review (service plus city) carry the real weight; putting the service and city in your reply is a smaller bonus on top. Steer the customer toward their own words, never script the review for them (field heuristic from 115+ agency audits).
+5. **Encourage detail naturally**: when asking, mention the service and the city ("a quick line about the bathroom renovation we did in Croix-Rousse helps others find us"). Detailed reviews mentioning service and city feed both rankings and AI answers. Keyword hierarchy: keywords the customer writes in their own review (service plus city) carry the real weight; putting the service and city in your reply is a smaller bonus on top. Steer the customer toward their own words, never script the review for them (field heuristic from 1100+ agency audits).
 
 **Explicit Google policy risk.** Never pay, discount, or incentivize reviews, never gate (filtering happy customers to Google and unhappy ones to a private form), never review-swap, never post fake reviews. All of these violate Google's review policies and can wipe every review or suspend the profile (measured: Google policy, see Sources); fake or incentivized undisclosed reviews are also illegal in several markets, including under the US FTC rule on consumer reviews (measured: see Sources).
 
@@ -254,7 +254,7 @@ Weekly or biweekly posts (offers, completed jobs, seasonal info) keep the profil
 
 ### Step 7: Build the location page and strengthen the linked website (LOC-01 to LOC-19)
 
-The website is the fourth pillar and the one local businesses skip most often (field heuristic). Maps ranking draws on the linked site's relevance and authority; a strong location page lifts the profile, and the profile sends behavioral signals back. Concrete case seen repeatedly: a competitor with fewer reviews but a complete linked site (online booking, real on-location photos, a proper location page) outranks a business that wins on review count alone, because the richer site gives Google more to match the query against (field heuristic from 115+ agency audits). Reviews lead, but the linked site can flip a close pack position.
+The website is the fourth pillar and the one local businesses skip most often (field heuristic). Maps ranking draws on the linked site's relevance and authority; a strong location page lifts the profile, and the profile sends behavioral signals back. Concrete case seen repeatedly: a competitor with fewer reviews but a complete linked site (online booking, real on-location photos, a proper location page) outranks a business that wins on review count alone, because the richer site gives Google more to match the query against (field heuristic from 1100+ agency audits). Reviews lead, but the linked site can flip a close pack position.
 
 **Location page skeleton**, in order (block levels in seo-page-sections/references/page-type-matrix.md, section 4; full checklist in references/location-page-template.md): H1 "{service} in {city}" (LOC-01); intro with service and city in the first 100 words and a CTA (LOC-12); full NAP, hours and embedded map (LOC-03 to LOC-05); services at this location with prices (LOC-06); areas and neighborhoods served (LOC-07); real photos (LOC-08); reviews of this location (LOC-09); local proof (LOC-10); parking and access (LOC-18); FAQ of local questions (LOC-11); final CTA; links to the services hub and sibling cities (LOC-14). Copy rules and the wireframe for the service content: seo-content-service-page.
 
@@ -422,4 +422,4 @@ Narrower requests use the same five parts, with the build section focused:
 - Ahrefs, AI Overviews brand visibility correlation (0.664 brand mentions vs 0.218 backlinks): ahrefs.com/blog/ai-overview-brand-correlation/ (measured correlation)
 - US FTC rule banning fake and undisclosed incentivized reviews (16 CFR Part 465): ftc.gov/news-events/news/press-releases/2024/08/ftc-announces-final-rule-banning-fake-reviews-testimonials (official)
 - Google LocalBusiness structured data: developers.google.com/search/docs/appearance/structured-data/local-business (official)
-- Field heuristics: 115+ real agency audits of local and service businesses, 2024-2026 (observational, labeled as such throughout)
+- Field heuristics: 1100+ real agency audits over the last 7 years, local and service businesses included (observational, labeled as such throughout)

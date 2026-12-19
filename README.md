@@ -4,7 +4,7 @@
 
 **SEO and GEO skills that work like a specification: they audit a page, compare it with the competitors that rank, and build the fix.** Rank in Google and get cited by ChatGPT, Perplexity, Gemini and Google AI Overviews.
 
-27 skills, 13 zero-dependency scripts, every threshold either measured (with its source) or labeled as a field heuristic from 115+ real agency audits. Free and open source.
+27 skills, 13 zero-dependency scripts, every threshold either measured (with its source) or labeled as a field heuristic from 1100+ real agency audits. Free and open source.
 
 ## How a page skill works
 

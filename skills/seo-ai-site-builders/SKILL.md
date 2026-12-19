@@ -272,4 +272,4 @@ Every verdict carries its evidence: the URL fetched and the word count observed.
 - Base44 product changelog (SEO and crawler snapshots): https://docs.base44.com/changelog/product
 - Base44 SSR and SSG feature requests, platform status in the open: https://feedback.base44.com/p/add-ssr-server-side-rendering-support
 - Static generation for Vite React apps: https://github.com/Daydreamer-riri/vite-react-ssg
-- Field heuristics: 115+ agency audits, labeled as such throughout
+- Field heuristics: 1100+ agency audits, labeled as such throughout
