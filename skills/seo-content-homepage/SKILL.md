@@ -53,7 +53,7 @@ Ask for, or pull from the vault, before writing a line. Missing facts become vis
 
 ### 1.2 Homepage requirements (HOME)
 
-Common requirements C-01 to C-27: skills/seo-geo-audit/references/common-page-spec.md. They apply to all three pages and are not repeated here. Thresholds are field heuristics from 115+ agency audits unless marked measured; "14 sites" counts come from the October 2026 coaching benchmark in `references/block-library.md` section 5. Block details (minimum spec per block) live in `references/block-library.md` section 1, same numbering.
+Common requirements C-01 to C-27: skills/seo-geo-audit/references/common-page-spec.md. They apply to all three pages and are not repeated here. Thresholds are field heuristics from 1100+ agency audits unless marked measured; "14 sites" counts come from the October 2026 coaching benchmark in `references/block-library.md` section 5. Block details (minimum spec per block) live in `references/block-library.md` section 1, same numbering.
 
 | ID | Requirement | Threshold | Verified by | Why |
 |---|---|---|---|---|
@@ -208,7 +208,7 @@ The offer page follows OFFER-01 to OFFER-17 in order: outcome, proof, problem, m
 
 ### 4.2 Copy rules
 
-Field heuristics from 115+ agency audits unless marked measured.
+Field heuristics from 1100+ agency audits unless marked measured.
 
 | Rule | Detail | Rows |
 |---|---|---|
@@ -313,5 +313,5 @@ The full table is in `references/block-library.md` section 5 (14 poker coaching 
 - Google, Organization structured data: https://developers.google.com/search/docs/appearance/structured-data/organization
 - FTC, Endorsement Guides: https://www.ftc.gov/legal-library/browse/rules/guides-concerning-use-endorsements-testimonials-advertising
 - Coaching benchmark (14 sites, October 2026): `references/block-library.md` section 5, measured.
-- Lengths, bold cadence, block order: field heuristics from 115+ agency audits, not Google statements.
+- Lengths, bold cadence, block order: field heuristics from 1100+ agency audits, not Google statements.
 - Internal: `docs/page-skill-standard.md`, `skills/seo-geo-audit/references/common-page-spec.md`, `skills/seo-geo-audit/references/audit-checklist.md` section 15, `skills/seo-page-sections/references/transverse-pages.md`.

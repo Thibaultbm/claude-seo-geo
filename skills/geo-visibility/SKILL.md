@@ -228,7 +228,7 @@ For commercial prompts, the engines often cite about the brand rather than the b
 | Surface | Why it matters | Action |
 |---|---|---|
 | Review platforms (G2, Capterra, Trustpilot) | Heavily retrieved for "best X" and "is X good" prompts | Complete profile, steady flow of recent reviews, canonical one-line description |
-| YouTube | A significant share of AI answer citations, around 15% (field heuristic from 115+ agency audits); Perplexity overweights it (measured, Profound) | Product walkthroughs and comparison videos, titles phrased as the buyer question |
+| YouTube | A significant share of AI answer citations, around 15% (field heuristic from 1100+ agency audits); Perplexity overweights it (measured, Profound) | Product walkthroughs and comparison videos, titles phrased as the buyer question |
 | Reddit and forums | Retrieved for authenticity-seeking prompts | Genuine participation where the brand is discussed; never astroturf |
 | LinkedIn | Entity corroboration, B2B prompts | Complete company page, same one-line description |
 | Your own /vs/ and /alternatives/ pages | Capture comparison fan-out subqueries | One page per major competitor pairing (seo-content-blog) |
@@ -299,4 +299,4 @@ Deliver a GEO visibility plan with five blocks:
 - Ahrefs, brand mentions vs backlinks correlation with AI Overview visibility (0.664 vs 0.218): https://ahrefs.com/blog/ai-overview-brand-correlation/
 - Search Engine Journal, John Mueller on llms.txt (no engine uses it): https://www.searchenginejournal.com/google-says-llms-txt-comparable-to-keywords-meta-tag/544804/
 - Google Search Central, AI features documentation (query fan-out, Google-Extended scope): https://developers.google.com/search/docs/appearance/ai-features
-- Items marked "field heuristic from 115+ agency audits" are practitioner observations from agency audit calls (2024-2026), not controlled studies.
+- Items marked "field heuristic from 1100+ agency audits" are practitioner observations from agency audit calls (2024-2026), not controlled studies.

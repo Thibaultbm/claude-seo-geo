@@ -64,7 +64,7 @@ Evaluate every opportunity against all five. A link that fails on relevance or p
 | 4 | Anchor naturalness | Varied anchors: brand, URL, generic, partial match | Fifty identical exact-match anchors is the single most readable footprint of manipulation. Natural profiles are messy. |
 | 5 | Placement in content | In the body of an article, surrounded by relevant text | An in-content link beats a footer link, a sidebar link, or a slot in a 500-link resources page. Position signals editorial intent. |
 
-External anchors are the opposite of internal anchors. Internal links use keyword anchors on purpose (see seo-internal-linking); external links should default to the brand name, the bare URL, or a generic phrase ("click here", "discover"). Keep exact-match keyword anchors on inbound external links close to zero: a keyword-heavy external anchor profile is the clearest over-optimization footprint there is, and it gets worse, not better, as more links arrive. (field heuristic from 115+ agency audits)
+External anchors are the opposite of internal anchors. Internal links use keyword anchors on purpose (see seo-internal-linking); external links should default to the brand name, the bare URL, or a generic phrase ("click here", "discover"). Keep exact-match keyword anchors on inbound external links close to zero: a keyword-heavy external anchor profile is the clearest over-optimization footprint there is, and it gets worse, not better, as more links arrive. (field heuristic from 1100+ agency audits)
 
 ### Follow and nofollow: take both
 
@@ -76,7 +76,7 @@ Since 2019, Google treats nofollow as a hint, not a directive, and added rel="sp
 
 ### Velocity: mimic organic growth
 
-Acquire 2-5 links per day at most, spread over 90 days, rather than 100 links in a week (field heuristic from 115+ agency audits, reinforced after the Google spam update of August 2025). Why: organic popularity grows gradually. A sudden spike on a site with no viral content is a pattern that link-spam detection is built to catch. Slow is also operationally sustainable: 30 minutes a day beats a heroic weekend.
+Acquire 2-5 links per day at most, spread over 90 days, rather than 100 links in a week (field heuristic from 1100+ agency audits, reinforced after the Google spam update of August 2025). Why: organic popularity grows gradually. A sudden spike on a site with no viral content is a pattern that link-spam detection is built to catch. Slow is also operationally sustainable: 30 minutes a day beats a heroic weekend.
 
 ### The 95/5 rule
 
@@ -96,7 +96,7 @@ Some niches still rank with thin content and aggressive pure link building. This
 
 ### Buy versus grind, an honest tradeoff
 
-There are two ways to earn the links Google still counts, and they suit different situations. The ninja linking methodology below is the zero-budget path: free, hands-on, and it doubles as the brand-mention play that feeds AI answers. But for a business with even a small budget, a single quality placement per month on a genuinely relevant thematic site, with the article written in-house to control quality and anchor, often returns more than hours spent grinding free directory and forum links by hand. The honest field position: stop pouring unpaid time into low-value free links when one well-chosen paid editorial placement plus a linkable asset moves the needle further. Keep the free ninja layer for brand presence and naturalness, concentrate paid effort on relevance and quality, never volume. The paid route carries a disclosure obligation, see The paid placement reality below. (field heuristic from 115+ agency audits)
+There are two ways to earn the links Google still counts, and they suit different situations. The ninja linking methodology below is the zero-budget path: free, hands-on, and it doubles as the brand-mention play that feeds AI answers. But for a business with even a small budget, a single quality placement per month on a genuinely relevant thematic site, with the article written in-house to control quality and anchor, often returns more than hours spent grinding free directory and forum links by hand. The honest field position: stop pouring unpaid time into low-value free links when one well-chosen paid editorial placement plus a linkable asset moves the needle further. Keep the free ninja layer for brand presence and naturalness, concentrate paid effort on relevance and quality, never volume. The paid route carries a disclosure obligation, see The paid placement reality below. (field heuristic from 1100+ agency audits)
 
 ## Workflow
 
@@ -176,13 +176,13 @@ Review the table monthly: re-check that links are still live and indexed, log ne
 |---|---|---|
 | Digital PR on proprietary data (annual study, benchmark, survey) | Journalists need numbers; a real dataset earns coverage no budget can buy. Links from press coverage of genuine studies passed the March 2026 spam update undamaged. | https://digitalapplied.com/blog/link-building-after-march-2026-strategies-post-update |
 | Contextual editorial links | In-content links from relevant articles are the strongest pattern across the five criteria. | Doctrine, criteria 1-5 above |
-| Linkable assets: free tools, calculators, templates, datasets | People link to things that do something. An asset earns links passively for years. | Field heuristic from 115+ agency audits |
-| Broken link building | You offer the webmaster a fix, not a favor. Find dead links on resource pages in your topic, propose your equivalent page. | Field heuristic from 115+ agency audits |
-| Partnerships and integrations | Partner pages, integration marketplaces, and co-marketing produce relevant dofollow links with real traffic. | Field heuristic from 115+ agency audits |
+| Linkable assets: free tools, calculators, templates, datasets | People link to things that do something. An asset earns links passively for years. | Field heuristic from 1100+ agency audits |
+| Broken link building | You offer the webmaster a fix, not a favor. Find dead links on resource pages in your topic, propose your equivalent page. | Field heuristic from 1100+ agency audits |
+| Partnerships and integrations | Partner pages, integration marketplaces, and co-marketing produce relevant dofollow links with real traffic. | Field heuristic from 1100+ agency audits |
 | Expert quotes (HARO-style source requests) | One good quote earns an editorial link, and quotes feed GEO directly: adding quotations measured up to +41% generative engine visibility in the Princeton GEO study. | https://arxiv.org/abs/2311.09735 |
-| Podcast and interview links | Every guest you host, and every show you appear on, is an editorial link or a badge from their site. Recurring, relevant, and they compound as the show grows. | Field heuristic from 115+ agency audits |
-| Embedded widget or tool on partner sites | A useful widget (calculator, live data, booking) placed on a partner page links back every time it renders. Serve it from your indexed root domain, not a separate app subdomain, or the link points at the wrong host. | Field heuristic from 115+ agency audits |
-| Link from a page already ranking on page one | When you place a link inside one of your own (or a partner's) articles that already ranks on page one, Google already trusts and crawls that URL, so the new link is found and weighted faster than the same link in a brand-new article that has to earn trust first. | Field heuristic from 115+ agency audits |
+| Podcast and interview links | Every guest you host, and every show you appear on, is an editorial link or a badge from their site. Recurring, relevant, and they compound as the show grows. | Field heuristic from 1100+ agency audits |
+| Embedded widget or tool on partner sites | A useful widget (calculator, live data, booking) placed on a partner page links back every time it renders. Serve it from your indexed root domain, not a separate app subdomain, or the link points at the wrong host. | Field heuristic from 1100+ agency audits |
+| Link from a page already ranking on page one | When you place a link inside one of your own (or a partner's) articles that already ranks on page one, Google already trusts and crawls that URL, so the new link is found and weighted faster than the same link in a brand-new article that has to earn trust first. | Field heuristic from 1100+ agency audits |
 
 The digital PR play has a GEO bonus worth spelling out to users: journalists cite the statistics, then LLMs cite the articles that repeat them. One proprietary number ("X% of [industry] does Y") can propagate through dozens of pages that all mention the brand as the source.
 
@@ -337,4 +337,4 @@ Punctuation, non-negotiable: never leave an em dash (U+2014) or an en dash (U+20
 - Aggarwal et al., GEO: Generative Engine Optimization (Princeton et al.), quotation impact on generative visibility: https://arxiv.org/abs/2311.09735
 - Semrush, most cited domains in AI answers and Reddit citation volatility: https://www.semrush.com/blog/most-cited-domains-ai/
 - Reporter Outreach, earned media share of AI citations (single source, medium confidence): https://www.reporteroutreach.com/blog/unlinked-brand-mentions
-- Velocity, 95/5 rule, spot family effectiveness: field heuristics from 115+ agency audits (2024-2026), not third-party measurements.
+- Velocity, 95/5 rule, spot family effectiveness: field heuristics from 1100+ agency audits over the last 7 years, not third-party measurements.

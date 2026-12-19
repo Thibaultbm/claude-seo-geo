@@ -48,7 +48,7 @@ The output of the quick start is a defensible shortlist; the full workflow turns
 
 ### 1. Nobody types what you think they type
 
-The most frequent finding in the field (field heuristic from 115+ agency audits): teams target their internal vocabulary while buyers type something else entirely. A consultancy writes "digital transformation enablement"; the buyer types "how to digitize invoices". A keyword is an empirical fact about other people's language, never a branding decision.
+The most frequent finding in the field (field heuristic from 1100+ agency audits): teams target their internal vocabulary while buyers type something else entirely. A consultancy writes "digital transformation enablement"; the buyer types "how to digitize invoices". A keyword is an empirical fact about other people's language, never a branding decision.
 
 Validate every candidate keyword against at least two independent evidence sources before it enters the map:
 
@@ -70,7 +70,7 @@ Google ranks one page per intent per site in most cases, and a page built for tw
 
 The long tail (specific, lower-volume queries) converts better and ranks faster because competition is thin. The head (broad, high-volume queries) takes quarters of authority building. Start with the long tail to generate revenue now, plan head terms as a program. Two traps frame this rule:
 
-- Ranking first on a query nobody types is worth nothing. Zero-volume trophies are a recurring audit finding (field heuristic from 115+ agency audits): validate demand before celebrating positions.
+- Ranking first on a query nobody types is worth nothing. Zero-volume trophies are a recurring audit finding (field heuristic from 1100+ agency audits): validate demand before celebrating positions.
 - No keyword strategy compensates for broken technical foundations. If the site has crawl, indexation, or rendering problems, fix them first with seo-technical; new pages would inherit the same invisibility.
 
 ### 4. Keywords and prompts are two maps of the same demand
@@ -159,7 +159,7 @@ When intent is ambiguous, read the live results page: what Google already ranks 
 
 ### Step 6: Run the cannibalization test
 
-Why: two pages targeting the same intent split internal links and ranking signals, and the merged page usually outranks both originals (field heuristic from 115+ agency audits). The test costs two searches and settles every "should these be separate pages" debate with evidence instead of opinion.
+Why: two pages targeting the same intent split internal links and ranking signals, and the merged page usually outranks both originals (field heuristic from 1100+ agency audits). The test costs two searches and settles every "should these be separate pages" debate with evidence instead of opinion.
 
 1. Search variant A in Google and note the top 10 URLs.
 2. Search variant B and compare.
@@ -172,7 +172,7 @@ Cannibalization is a within-site problem: two pages of the SAME site competing f
 
 ### Step 7: Build the placement matrix
 
-Why: ranking signals concentrate in a few locations. A keyword absent from these locations is a keyword the page does not target, whatever the body text says. This matrix is the recurring on-page checklist from 115+ agency audits (field heuristic).
+Why: ranking signals concentrate in a few locations. A keyword absent from these locations is a keyword the page does not target, whatever the body text says. This matrix is the recurring on-page checklist from 1100+ agency audits (field heuristic).
 
 For each of the 5 priority keywords, verify presence in all 8 placements:
 
@@ -207,7 +207,7 @@ Prompt research is keyword research for AI assistants, and it is a separate disc
 
 Two consequences change targeting entirely:
 
-1. AI engines sample roughly 10-20 sources per answer instead of ranking 1000. A page that answers exactly one ultra-niche subquestion often wins its citation against a bigger generalist page (field heuristic from 115+ agency audits). Niche precision beats broad authority more often in AI answers than in classic rankings.
+1. AI engines sample roughly 10-20 sources per answer instead of ranking 1000. A page that answers exactly one ultra-niche subquestion often wins its citation against a bigger generalist page (field heuristic from 1100+ agency audits). Niche precision beats broad authority more often in AI answers than in classic rankings.
 2. Semantic similarity between the page title and the fan-out subqueries is the strongest measured citation predictor in Ahrefs' study of 1.4M prompts (https://ahrefs.com/blog/why-chatgpt-cites-pages/). Title the page like the subquestion it answers.
 
 Example fan-out for "best invoicing software for freelancers":
@@ -318,4 +318,4 @@ Example prompt panel rows:
 - Google Search Central, AI features and your website (official query fan-out documentation): https://developers.google.com/search/docs/appearance/ai-features
 - Search Engine Land, How to optimize for query fan-out: https://searchengineland.com/guide/how-to-optimize-for-query-fan-out
 - Ahrefs, study of 1.4M prompts on why ChatGPT cites pages (title similarity as top predictor, measured): https://ahrefs.com/blog/why-chatgpt-cites-pages/
-- Items marked "field heuristic from 115+ agency audits" are practitioner observations from agency audit calls (2024-2026), not controlled studies. Treat them as strong priors to verify on each site, not as laws.
+- Items marked "field heuristic from 1100+ agency audits" are practitioner observations from agency audit calls (2024-2026), not controlled studies. Treat them as strong priors to verify on each site, not as laws.

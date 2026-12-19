@@ -104,7 +104,7 @@ Prioritized by SEO and GEO return, not by reach or follower count. Spend first w
 
 ### Priority 1: YouTube
 
-YouTube is two things at once: the second largest search engine in the world, and a heavily cited AI surface (Perplexity overweights it, https://www.tryprofound.com/blog/ai-platform-citation-patterns; field heuristic from 115+ agency audits puts YouTube near 15% of AI answer citations). It earns the top slot because it pays back on both fronts simultaneously.
+YouTube is two things at once: the second largest search engine in the world, and a heavily cited AI surface (Perplexity overweights it, https://www.tryprofound.com/blog/ai-platform-citation-patterns; field heuristic from 1100+ agency audits puts YouTube near 15% of AI answer citations). It earns the top slot because it pays back on both fronts simultaneously.
 
 Why text matters more than production value here: AI engines and YouTube search read text (title, description, transcript, captions), not the pixels of the video. A polished video with a thin description is invisible to the systems that drive discovery.
 
@@ -165,7 +165,7 @@ Be honest with users: posting on every platform to "be everywhere" dilutes effor
 
 Punctuation, non-negotiable: never leave an em dash (U+2014) or an en dash (U+2013) in anything posted under the client's name. Replace every one with a comma; use a colon, a period or parentheses when a comma loses the sense. Social feeds are where readers are quickest to spot machine output and say so publicly, and a post read as AI-generated kills the reach the repurposing was meant to earn. The rule covers post copy, video titles and descriptions, thread text, captions and community replies. Sweep for both characters before scheduling. Hyphens in compound words and ranges written with "to" are untouched.
 
-### Cadence (field heuristic from 115+ agency audits, not a measured optimum)
+### Cadence (field heuristic from 1100+ agency audits, not a measured optimum)
 
 | Surface | Sustainable rhythm |
 |---|---|
@@ -274,4 +274,4 @@ State which claims are measured (with the source URL) and which are field heuris
 - Ahrefs, brand mentions versus backlinks correlation with AI Overview presence (0.664 versus 0.218), 75,000 brands: https://ahrefs.com/blog/ai-overview-brand-correlation/
 - Aggarwal et al., GEO: Generative Engine Optimization (Princeton et al.), impact of statistics and citations on generative visibility: https://arxiv.org/abs/2311.09735
 - The position that social signals are not a direct Google ranking factor, and that social links are nofollow and pass no PageRank, is stated publicly by Google and verifiable in its guidance; no single URL is cited here to avoid misattribution.
-- Items marked "field heuristic from 115+ agency audits" (YouTube near 15% of AI citations, cadence figures) are practitioner observations from agency audit calls (2024-2026), not controlled studies.
+- Items marked "field heuristic from 1100+ agency audits" (YouTube near 15% of AI citations, cadence figures) are practitioner observations from agency audit calls (2024-2026), not controlled studies.

@@ -9,7 +9,7 @@ metadata:
 
 # Collection Page SEO and GEO
 
-Collection and category pages (PLPs) win the category-level money queries, yet most stores ship them as a bare product grid with no editorial content (field observation from 115+ agency audits). They fail in three ways: no text to rank or quote, filter and pagination URLs that drown the crawl, and empty or duplicate collections that drag sitewide quality. This skill runs the four phases of the page standard (spec, audit, benchmark, build) with placement, faceting and pagination rules that protect both rankings and conversion.
+Collection and category pages (PLPs) win the category-level money queries, yet most stores ship them as a bare product grid with no editorial content (field observation from 1100+ agency audits). They fail in three ways: no text to rank or quote, filter and pagination URLs that drown the crawl, and empty or duplicate collections that drag sitewide quality. This skill runs the four phases of the page standard (spec, audit, benchmark, build) with placement, faceting and pagination rules that protect both rankings and conversion.
 
 ## Company knowledge first (Obsidian)
 
@@ -40,7 +40,7 @@ If the working environment contains an Obsidian vault or any local knowledge bas
 
 ## Phase 1. The spec
 
-Common requirements C-01 to C-27: skills/seo-geo-audit/references/common-page-spec.md. Every collection page must pass them too; the rows below only add or sharpen what is specific to a listing page. Evidence labels: "measured" (with source), "Google documentation", "standard practice", or "field heuristic from 115+ agency audits".
+Common requirements C-01 to C-27: skills/seo-geo-audit/references/common-page-spec.md. Every collection page must pass them too; the rows below only add or sharpen what is specific to a listing page. Evidence labels: "measured" (with source), "Google documentation", "standard practice", or "field heuristic from 1100+ agency audits".
 
 | ID | Requirement | Threshold | Verified by | Why |
 |---|---|---|---|---|
@@ -49,13 +49,13 @@ Common requirements C-01 to C-27: skills/seo-geo-audit/references/common-page-sp
 | COL-03 | H1 names the category as buyers name it (sharpens C-03) | "Linen Dresses", never "Our Collection" | h1_missing, h1_multiple, manual | The head term of the page (standard practice) |
 | COL-04 | Title {Category} \| {Brand} or {Category} - {Qualifier} \| {Brand} (sharpens C-01) | about 60 characters, unique across all collections | title_short, title_long, manual uniqueness check | Templates mint near-identical titles and Google rewrites them unpredictably (Google documentation) |
 | COL-05 | Slug /collections/{category-keyword}, mirroring the motif the leaders use (sharpens C-23) | descriptive words, hyphens, no internal IDs | url_hygiene, manual | 89.78% of ChatGPT-cited pages had descriptive slugs vs 81.11% (measured, Ahrefs, correlational) |
-| COL-06 | Meta description: what the range covers + one differentiator + one offer fact (sharpens C-02) | about 150-160 characters, handwritten | meta_missing, meta_short, meta_long | The snippet sells the click (field heuristic from 115+ agency audits) |
-| COL-07 | Top intro under the H1, opening with the category keyword as its first word, bolded | 1-2 sentences maximum | kw_not_in_intro, kw_not_bold, manual | More text on top pushes products below the fold and costs sales (field heuristic from 115+ agency audits) |
-| COL-08 | Bottom SEO block below the product grid, in the served HTML | 400-800 words; accordion allowed, hidden from users never | thin_content, page_benchmark.py "words", manual position | Feeds Google and AI assistants at no conversion cost (field heuristic from 115+ agency audits; cloaking boundary per Google spam policies) |
+| COL-06 | Meta description: what the range covers + one differentiator + one offer fact (sharpens C-02) | about 150-160 characters, handwritten | meta_missing, meta_short, meta_long | The snippet sells the click (field heuristic from 1100+ agency audits) |
+| COL-07 | Top intro under the H1, opening with the category keyword as its first word, bolded | 1-2 sentences maximum | kw_not_in_intro, kw_not_bold, manual | More text on top pushes products below the fold and costs sales (field heuristic from 1100+ agency audits) |
+| COL-08 | Bottom SEO block below the product grid, in the served HTML | 400-800 words; accordion allowed, hidden from users never | thin_content, page_benchmark.py "words", manual position | Feeds Google and AI assistants at no conversion cost (field heuristic from 1100+ agency audits; cloaking boundary per Google spam policies) |
 | COL-09 | Buying-guide headings phrased as real questions | 3+ H2/H3 (how to choose, which type for which use, sizing, materials, care) | no_question_h2, page_benchmark.py "question_h" | Matches what people and assistants ask (applies C-13) |
-| COL-10 | Comparison table of the category's sub-types, as a real HTML table | rows: use case, price range, strengths | section_audit comparison_table, any_table; no_table | The passage format AI answers quote for "best X" (field heuristic from 115+ agency audits) |
+| COL-10 | Comparison table of the category's sub-types, as a real HTML table | rows: use case, price range, strengths | section_audit comparison_table, any_table; no_table | The passage format AI answers quote for "best X" (field heuristic from 1100+ agency audits) |
 | COL-11 | Definitions of category terms in plain language | 3-5 terms | section_audit definitions | Qualifies non-expert buyers, long-tail coverage |
-| COL-12 | FAQ of real buyer questions (search suggestions, People Also Ask, support tickets, GSC), first sentence a standalone fact | 3+ questions, 40-80 word answers | section_audit faq, manual | Extraction material and objection handling (field heuristic from 115+ agency audits) |
+| COL-12 | FAQ of real buyer questions (search suggestions, People Also Ask, support tickets, GSC), first sentence a standalone fact | 3+ questions, 40-80 word answers | section_audit faq, manual | Extraction material and objection handling (field heuristic from 1100+ agency audits) |
 | COL-13 | Keyword placement, bolding and density applied to the two text zones (applies C-09, C-10, C-11) | category keyword + the most important secondary keywords bolded; placement coverage 60%+; no term above 2.5% | no_bold, kw_not_bold, kw_placement_low, keyword_stuffing | Product names repeated in the grid inflate density: judge the copy, not the cards |
 | COL-14 | Product cards with real images (alt text), name, price as HTML text, link to the PDP | every card on page 1 | section_audit images, price_in_text; alt_missing; manual | The reason the page exists; images and prices are what shoppers and assistants read (applies C-15) |
 | COL-15 | H1, intro, first page of product links and the bottom block present in the raw server HTML | all four, without JavaScript | likely_js_rendered, curl | Major AI crawlers do not execute JavaScript (measured, Vercel; applies C-21) |
@@ -63,11 +63,11 @@ Common requirements C-01 to C-27: skills/seo-geo-audit/references/common-page-sp
 | COL-17 | Filter, sort and parameter URLs controlled, mechanism chosen by goal (section 4.7) | canonical to the clean URL by default; never robots.txt Disallow and noindex on the same URL at the same time; sort, view, session parameters out of the crawl | manual (curl on filter URLs, GSC page indexing, logs); canonical_other is the expected result on a filter URL | Faceted navigation is the canonical crawl-waste scenario (Google documentation) |
 | COL-18 | An indexable facet passes all three tests | real demand + distinct inventory + unique title, H1, intro; self-canonical; created one by one | manual + seo-keyword-research | Mass facet pages match Google's doorway definition (Google documentation) |
 | COL-19 | Pagination: page 2+ self-canonical, indexable, unique title, plain links | never canonical to page 1; title {Category} - Page {N} \| {Brand}; `<a href>` links; infinite scroll with paginated fallback | seo_audit.py on ?page=2 (canonical_other = Fail), manual | Canonical to page 1 orphans deep products (Google documentation) |
-| COL-20 | No indexable empty or thin collections | 0-2 products: merge or noindex; seasonal URLs kept and reused | manual (product count per collection) | Dead listings dilute sitewide quality and crawl budget (field heuristic from 115+ agency audits) |
-| COL-21 | Collection linked as a money page (applies C-16, C-19) | one click from the home menu; sister-collection block; top products and blog guides link back with the category keyword as anchor; breadcrumbs on PDPs and sub-collections | section_audit breadcrumb, internal_links; generic_anchor; manual | Collections, not PDPs, win category-level queries (field observation from 115+ agency audits) |
+| COL-20 | No indexable empty or thin collections | 0-2 products: merge or noindex; seasonal URLs kept and reused | manual (product count per collection) | Dead listings dilute sitewide quality and crawl budget (field heuristic from 1100+ agency audits) |
+| COL-21 | Collection linked as a money page (applies C-16, C-19) | one click from the home menu; sister-collection block; top products and blog guides link back with the category keyword as anchor; breadcrumbs on PDPs and sub-collections | section_audit breadcrumb, internal_links; generic_anchor; manual | Collections, not PDPs, win category-level queries (field observation from 1100+ agency audits) |
 | COL-22 | CollectionPage + ItemList + BreadcrumbList, no empty nodes (sharpens C-18) | ItemList URLs match the rendered page 1; no Product + Offer on every grid item; no empty `name` or `itemListElement` | schema_none, jsonld_invalid, schema_fields, page_benchmark.py "schema", manual | Product markup targets single-product pages; markup must mirror the page (Google documentation) |
 | COL-23 | Claims are honest (sharpens C-24) | "best", "n°1", "cheapest" sourced or removed; table facts true of the live catalog; promotions and urgency real | superlative_claim, manual | Unbacked claims are discounted by shoppers, raters and models |
-| COL-24 | Stable URL | no slug rename; if unavoidable, 301 + internal links updated the same day | manual | Renames discard the links, rankings and AI citations the old URL earned (field practice from 115+ agency audits) |
+| COL-24 | Stable URL | no slug rename; if unavoidable, 301 + internal links updated the same day | manual | Renames discard the links, rankings and AI citations the old URL earned (field practice from 1100+ agency audits) |
 
 ## Phase 2. Audit the existing page
 
@@ -196,7 +196,7 @@ Punctuation, non-negotiable (C-25): never leave an em dash (U+2014) or an en das
 
 Why unique titles matter here specifically: collection templates generate titles mechanically, so stores routinely ship dozens of near-identical titles, and Google then rewrites them unpredictably (https://developers.google.com/search/docs/appearance/title-link). Why descriptive slugs: in an Ahrefs analysis of pages cited by ChatGPT, 89.78 percent of cited pages had descriptive slugs versus 81.11 percent in the comparison set (measured, correlational: https://ahrefs.com/blog/why-chatgpt-cites-pages/). /collections/linen-dresses earns citations that /collections/c-118 does not.
 
-Competitive nuance on the slug: look at the URL segment the leaders already ranking for the query use (Phase 3), and match that pattern rather than inventing your own. If the pages winning "photovoltaic label" all sit on a slug like /etiquette-photovoltaique, mirror that exact wording; Google has confirmed the term matches buyer intent on that query, so reusing the proven motif is safer than a synonym (field heuristic from 115+ agency audits).
+Competitive nuance on the slug: look at the URL segment the leaders already ranking for the query use (Phase 3), and match that pattern rather than inventing your own. If the pages winning "photovoltaic label" all sit on a slug like /etiquette-photovoltaique, mirror that exact wording; Google has confirmed the term matches buyer intent on that query, so reusing the proven motif is safer than a synonym (field heuristic from 1100+ agency audits).
 
 ### 4.7 Faceted navigation: control the URL explosion (COL-17, COL-18)
 
@@ -249,13 +249,13 @@ Infinite scroll and "load more" need a paginated URL fallback with real `<a href
 | 1-2 products | Merge into the parent unless the term has strong demand and inventory will grow | A near-empty grid satisfies nobody and drags perceived site quality |
 | 3+ products with demand | Keep and optimize | Enough inventory to satisfy the query |
 
-Why this matters at the site level: dozens of indexable empty collections dilute the quality profile Google evaluates sitewide, and they waste the crawl budget the real collections need (field heuristic from 115+ agency audits).
+Why this matters at the site level: dozens of indexable empty collections dilute the quality profile Google evaluates sitewide, and they waste the crawl budget the real collections need (field heuristic from 1100+ agency audits).
 
-Mono-product case, the "real catalogue" tactic: a business selling essentially one product has no collection to fill, so the collection page looks empty and barely exists to Google. Split the single product into genuine variants (packaging, color, format, size, quantity bundle) so the collection lists several real, separately purchasable items and reads as a true category rather than a one-item shell (field heuristic from 115+ agency audits). The variants must be honestly distinct purchasable options, not the same item cloned under different URLs, which would be the doorway and near-duplicate problem from 4.7.
+Mono-product case, the "real catalogue" tactic: a business selling essentially one product has no collection to fill, so the collection page looks empty and barely exists to Google. Split the single product into genuine variants (packaging, color, format, size, quantity bundle) so the collection lists several real, separately purchasable items and reads as a true category rather than a one-item shell (field heuristic from 1100+ agency audits). The variants must be honestly distinct purchasable options, not the same item cloned under different URLs, which would be the doorway and near-duplicate problem from 4.7.
 
 ### 4.10 Internal links: collections are the money pages (COL-21)
 
-In most audited stores, collections, not PDPs, win the category-level queries that drive revenue (field observation from 115+ agency audits). Link them accordingly:
+In most audited stores, collections, not PDPs, win the category-level queries that drive revenue (field observation from 1100+ agency audits). Link them accordingly:
 
 - Main menu: every revenue collection reachable in one click from the home page
 - Sister collections: a "related categories" block on each collection
@@ -318,7 +318,7 @@ The comparison table and the FAQ answers are the passages assistants lift. Make 
 
 ### Descriptive slugs, stable URLs (COL-05, COL-24)
 
-Beyond the Ahrefs citation correlation (4.6), assistants cite and revisit URLs: renaming a collection slug discards the citations the old URL earned. If a rename is unavoidable, 301 the old URL and update internal links the same day (field practice from 115+ agency audits).
+Beyond the Ahrefs citation correlation (4.6), assistants cite and revisit URLs: renaming a collection slug discards the citations the old URL earned. If a rename is unavoidable, 301 the old URL and update internal links the same day (field practice from 1100+ agency audits).
 
 ### Server-rendered HTML only (COL-15)
 
@@ -326,11 +326,11 @@ Many storefront themes render the product grid, filters and even the text block 
 
 ### Special case: source the text from Google Maps reviews (COL-16, COL-23)
 
-For a directory or listing page that profiles a real venue (a marketplace entry, a local annuaire, a curated collection of places), the venue's own Google Maps reviews are a source of fresh, specific themes. Use them as research, not as text: read the recent reviews and write, in your own words, a short current passage about what customers consistently mention: the atmosphere, the felt experience, in plain factual language attributed as customer feedback rather than presented as your own claims (field heuristic from 115+ agency audits). Licensing caveat: Google Maps Platform terms restrict caching and repurposing Places content (reviews are meant to be displayed as-is, with attribution, via the API), and each review text remains its author's copyright, so never republish or lightly paraphrase the review texts themselves. Done this way, the page gains concrete, up-to-date detail that a templated description lacks, exactly the kind of specific material assistants quote.
+For a directory or listing page that profiles a real venue (a marketplace entry, a local annuaire, a curated collection of places), the venue's own Google Maps reviews are a source of fresh, specific themes. Use them as research, not as text: read the recent reviews and write, in your own words, a short current passage about what customers consistently mention: the atmosphere, the felt experience, in plain factual language attributed as customer feedback rather than presented as your own claims (field heuristic from 1100+ agency audits). Licensing caveat: Google Maps Platform terms restrict caching and repurposing Places content (reviews are meant to be displayed as-is, with attribution, via the API), and each review text remains its author's copyright, so never republish or lightly paraphrase the review texts themselves. Done this way, the page gains concrete, up-to-date detail that a templated description lacks, exactly the kind of specific material assistants quote.
 
 ### Special case: position 2 on navigational brand queries (COL-23)
 
-On navigational queries shaped "brand + reviews" or "brand + alternative", position 1 is the brand's own official property and is not realistically contestable. The opening is position 2: a comparative or directory page that lists the brand alongside its alternatives, or aggregates independent reviews of it (field heuristic from 115+ agency audits). This is a recurring play for marketplaces and directories: the page does not need to outrank the brand, only to own the second slot that captures the searcher looking for outside opinion. Stay accurate about every brand named; invented comparison facts are a liability.
+On navigational queries shaped "brand + reviews" or "brand + alternative", position 1 is the brand's own official property and is not realistically contestable. The opening is position 2: a comparative or directory page that lists the brand alongside its alternatives, or aggregates independent reviews of it (field heuristic from 1100+ agency audits). This is a recurring play for marketplaces and directories: the page does not need to outrank the brand, only to own the second slot that captures the searcher looking for outside opinion. Stay accurate about every brand named; invented comparison facts are a liability.
 
 ### Measure
 
@@ -399,4 +399,4 @@ URL: {url} | Target query: {category keyword} (intent: commercial) | Date: {date
 - https://vercel.com/blog/the-rise-of-the-ai-crawler (AI crawlers do not execute JavaScript, measured)
 - Common page spec C-01 to C-27: skills/seo-geo-audit/references/common-page-spec.md; finding codes: skills/seo-geo-audit/references/audit-checklist.md section 15
 
-All thresholds labeled "field heuristic from 115+ agency audits" come from recurring patterns in real audit work, not from controlled studies. Treat them as strong defaults to adapt, not as guarantees.
+All thresholds labeled "field heuristic from 1100+ agency audits" come from recurring patterns in real audit work, not from controlled studies. Treat them as strong defaults to adapt, not as guarantees.

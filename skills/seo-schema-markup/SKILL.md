@@ -173,7 +173,7 @@ Organization completeness, since this node feeds knowledge panels: logo at 112x1
 
 - Generate from data, never by hand: bind template fields to the product database or CMS collections. Hand-edited JSON drifts from the page and breaks on the first locale-formatted date.
 - Roll out one template at a time (all product pages, then all articles), validate a sample of 3 to 5 URLs per template, and watch the matching GSC Enhancements report for a week before starting the next type.
-- Spot-check after every theme or plugin update: updates silently duplicate or reorder markup more often than they break it visibly (field observation from 115+ audits).
+- Spot-check after every theme or plugin update: updates silently duplicate or reorder markup more often than they break it visibly (field observation from 1100+ audits).
 - Keep a one-page registry of which template outputs which types and where the code lives. The next audit starts there instead of rediscovering everything.
 
 ### Troubleshooting lost rich results (runbook)
@@ -334,4 +334,4 @@ Definition of done for any schema task:
 - Sitelinks search box retirement: https://developers.google.com/search/blog/2024/10/sitelinks-search-box
 - Bing webmaster guidelines (structured data): https://www.bing.com/webmasters/help/webmaster-guidelines-30fba23a
 - Validators, free, no API key: https://validator.schema.org and https://search.google.com/test/rich-results
-- Field notes: 115+ agency audits, labeled as such throughout
+- Field notes: 1100+ agency audits, labeled as such throughout

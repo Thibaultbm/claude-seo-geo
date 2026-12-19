@@ -53,7 +53,7 @@ Format each highlighted review as: first name, buyer situation, problem, result.
 
 > Marie, runs a food truck: "I needed a burner that survives daily transport. Two years in, it still lights on the first click."
 
-Show 2-3 of these as text near the buy box, the full list lower. If video reviews exist, place one above the written list: video outperforms text for conversion (field observation from 115+ agency audits). Every displayed review must be real; markup only what is displayed.
+Show 2-3 of these as text near the buy box, the full list lower. If video reviews exist, place one above the written list: video outperforms text for conversion (field observation from 1100+ agency audits). Every displayed review must be real; markup only what is displayed.
 
 ## ChatGPT Shopping feed mapping
 
