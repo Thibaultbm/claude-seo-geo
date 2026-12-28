@@ -13,10 +13,6 @@ A product page (PDP) has two jobs: win the transactional query ("buy X", "X pric
 
 This skill runs the four phases of the page skill standard (`docs/page-skill-standard.md`): spec, audit, benchmark, build. Rules come from 1100+ real agency audits (labeled field heuristics) combined with sourced 2026 practices (labeled measured or documented, with the source).
 
-## Company knowledge first (Obsidian)
-
-If the working environment contains an Obsidian vault or any local knowledge base (a folder of .md notes, often with a .obsidian directory), read the relevant notes before acting: brand and product facts, target keywords, competitors, and the SEO action log of what was already tried. Ground every recommendation in that context instead of asking the user for facts the vault already holds. At the end of the session, append the actions taken to the vault's SEO action log so the next session starts informed.
-
 ## When to use
 
 - Writing or rewriting a product description or a full product page
@@ -142,7 +138,7 @@ Then define the information gain: what the client page will say that none of the
 
 ### 4.1 Collect the facts
 
-Pull from the vault, the product information system or the owner. Unknowns stay `{to confirm}`, never invented.
+Pull from the site, the product information system or the owner. Unknowns stay `{to confirm}`, never invented.
 
 | Fact | Used in |
 |---|---|

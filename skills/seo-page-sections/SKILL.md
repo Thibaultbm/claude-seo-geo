@@ -13,10 +13,6 @@ Most pages that fail do not fail on tags. They fail because a block that buyers 
 
 Two audits, two altitudes. `seo-geo-audit` asks "is this site healthy" (crawl, speed, indexation, tags, schema). This skill asks "does this site have the pages it needs, and does each page contain the blocks a page of its type must contain". Run it when the technical layer is already fine and the page still underperforms, or when the deliverable is a build list rather than a diagnosis. It is the entry point for every page type that has no dedicated skill, and for site-level audits.
 
-## Company knowledge first (Obsidian)
-
-If the working environment contains an Obsidian vault or any local knowledge base (a folder of .md notes, often with a .obsidian directory), read the relevant notes before writing any block: real product facts, real prices, real client names, positioning, the competitors worth comparing against, and the SEO action log. Every block this skill generates asserts facts about the business, so unsourced invention is the main failure mode. Ground each block in the vault, and append what was added to the vault's SEO action log at the end of the session.
-
 ## When to use
 
 - Someone asks what is missing on their site, on a page, or what to add to improve it.
@@ -208,7 +204,7 @@ A page missing eleven blocks does not get an eleven-item to-do list, it gets thr
 
 These override everything in the section library.
 
-1. Never invent a fact. Prices, delivery times, certifications, materials, client names, review text and comparison data must come from the vault, the site, or the owner. If a fact is needed and unavailable, write the block with a clearly marked placeholder (`{to confirm: price}`) and list the placeholders at the end of the deliverable as questions for the owner.
+1. Never invent a fact. Prices, delivery times, certifications, materials, client names, review text and comparison data must come from the site or the owner. If a fact is needed and unavailable, write the block with a clearly marked placeholder (`{to confirm: price}`) and list the placeholders at the end of the deliverable as questions for the owner.
 2. Never fabricate social proof (SEC-26). Reviews, ratings, logos and case studies must be real and already earned. Marking up a rating that is not displayed, or displaying a review that was never written, is a policy violation and a trust failure.
 3. Comparison claims must be checkable. Every row of a competitor comparison must be verifiable on the competitor's own public page on the day it is written, and dated for that reason.
 4. The visible page is the source of truth. Schema mirrors what a human can see; feeds export what the page says. A block that exists only in markup is a liability (seo-schema-markup).

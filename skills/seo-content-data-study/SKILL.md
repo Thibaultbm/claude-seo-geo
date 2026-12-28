@@ -13,10 +13,6 @@ Every company that has customers has data nobody else has: results by type of cl
 
 Competitors cannot copy these pages, because they do not have the data. That is why a data study is the flagship play of seo-backlinks and the strongest information gain a page can carry.
 
-## Company knowledge first (Obsidian)
-
-If the working environment contains an Obsidian vault or any local knowledge base (a folder of .md notes, often with a .obsidian directory), read it before acting: which data exists and where it lives, the consent rules for naming clients, the case study thresholds already decided, the category taxonomy, studies already published. Log each study (dataset, period, sample size, page URL) to the vault's note on studies, enriching the existing note.
-
 ## Hard rules
 
 1. **Nobody is identifiable.** Published data names a category, never a company, unless that company gave written consent (case studies, Step 6). No name, domain, logo, exact revenue, city plus niche combination, or screenshot that shows one.

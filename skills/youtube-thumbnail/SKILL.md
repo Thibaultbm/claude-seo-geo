@@ -11,10 +11,6 @@ metadata:
 
 Most viewers see a thumbnail at the size of a stamp, next to a dozen others. A thumbnail works when, at that size, one face or one image and two to six words make the promise obvious, in the brand's colors, and when the video keeps that promise. The automatic frame YouTube proposes is never accepted.
 
-## Company knowledge first (Obsidian)
-
-If the working environment contains an Obsidian vault or any local knowledge base (a folder of .md notes, often with a .obsidian directory), read the relevant notes before acting: the brand guidelines (colors with their hex codes, fonts, logo files), the reference photos of the people who appear on camera, and past thumbnails with their click-through rates. At the end, record the validated template and any new rule in the note that owns them.
-
 ## When to use this skill
 
 | The user wants | Use this skill? | Where it belongs |

@@ -11,10 +11,6 @@ metadata:
 
 A description does three jobs at once: it sends viewers to the offer (line one), it tells YouTube, Google and AI engines what the video covers (the summary), and it lets viewers jump to the part they came for (the chapters). This skill writes all three from the transcript, never from memory of the video, and checks the result with a script before anything is pasted.
 
-## Company knowledge first (Obsidian)
-
-If the working environment contains an Obsidian vault or any local knowledge base (a folder of .md notes, often with a .obsidian directory), read the relevant notes before acting: the channel's fixed blocks (offer link, social profiles, introduction sentence), the target keywords, the house writing rules and past descriptions that performed. Ground every choice in that context instead of asking for facts the vault already holds. At the end, record any new fixed block or rule in the note that owns it.
-
 ## When to use this skill
 
 | The user wants | Use this skill? | Where it belongs |
@@ -93,7 +89,7 @@ Every link to your own site carries UTM parameters so the visits show up as YouT
 https://example.com/?utm_source=youtube&utm_medium=social&utm_campaign=<topic>&utm_content=<video-slug>-<lang>
 ```
 
-Keep the same `utm_source` and `utm_medium` on every video; only `utm_campaign` and `utm_content` change. The channel and campaign naming convention belongs in geo-tracking.
+Keep the same `utm_source` and `utm_medium` on every video; only `utm_campaign` and `utm_content` change. The source, medium and campaign naming convention belongs in seo-lead-attribution.
 
 ## Chapters
 

@@ -13,10 +13,6 @@ The homepage is the strongest page of a small site: most backlinks land there, e
 
 This skill fixes that in four phases (spec, audit, benchmark, build, see `docs/page-skill-standard.md`) with a measurable finish line.
 
-## Company knowledge first (Obsidian)
-
-If the working environment contains an Obsidian vault or any local knowledge base (a folder of .md notes, often with a .obsidian directory), read the relevant notes before writing: offer facts, real prices, real client results, founder story and credentials, positioning, competitors, social profile URLs, and the SEO action log. Every block of a homepage asserts facts about the business, so invented numbers are the main failure mode. At the end of the session, append what was published to the vault's SEO action log.
-
 ## When to use
 
 - A homepage or sales page is thin, slogan-only, or has only a generic FAQ.
@@ -38,7 +34,7 @@ If the working environment contains an Obsidian vault or any local knowledge bas
 
 ### 1.1 Facts the spec needs
 
-Ask for, or pull from the vault, before writing a line. Missing facts become visible placeholders `{to confirm}`, never inventions.
+Take from the site, or ask the owner, before writing a line. Missing facts become visible placeholders `{to confirm}`, never inventions.
 
 | Fact | Used in |
 |---|---|
