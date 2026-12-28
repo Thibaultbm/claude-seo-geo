@@ -140,7 +140,7 @@ Claude Code plugin (recommended):
 /plugin install seo-geo-aeo@sorank
 ```
 
-With the skills CLI (asks which agent to install into: Codex from ChatGPT, Claude Code, Cursor, Gemini CLI and others):
+With the skills CLI, which detects your agents (Codex from ChatGPT, Claude Code, Cursor, Gemini CLI and others). Add `-a codex` to install for Codex only:
 
 ```
 npx skills add Thibaultbm/seo-geo-aeo
