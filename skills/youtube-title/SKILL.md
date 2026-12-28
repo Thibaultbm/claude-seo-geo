@@ -11,10 +11,6 @@ metadata:
 
 The title and the thumbnail are read together, in under a second. The title carries the search keyword so YouTube, Google and AI engines know what the video answers; the thumbnail carries the emotional hook or the result. They complete each other and never repeat each other word for word. This skill writes the title and hands the hook to youtube-thumbnail.
 
-## Company knowledge first (Obsidian)
-
-If the working environment contains an Obsidian vault or any local knowledge base (a folder of .md notes, often with a .obsidian directory), read the relevant notes before acting: target keywords, audience and personas, the house writing rules (form of address, capitalization, forbidden words) and the titles of past videos with their results. Ground every choice in that context. At the end, record the chosen title and any new rule in the note that owns them.
-
 ## When to use this skill
 
 | The user wants | Use this skill? | Where it belongs |

@@ -31,6 +31,12 @@ jobs:
         run: |
           python3 -c "import ast; ast.parse(open('skills/seo-competitor-analysis/scripts/competitor_sitemaps.py').read())"
           python3 -c "import ast; ast.parse(open('skills/seo-content-data-study/scripts/data_study.py').read())"
+      - name: Lead attribution audit (offline fixtures)
+        run: python3 scripts/test_attribution_audit.py
+      - name: Lead attribution browser script (jsdom)
+        run: |
+          npm install --no-save --no-package-lock jsdom@26
+          node scripts/test_attribution_js.js
       - name: Smoke-test the Search Console differ (offline parse only)
         run: python3 -c "import ast; ast.parse(open('skills/seo-traffic-drop/scripts/gsc_diff.py').read())"
       - name: Smoke-test the comparison hub checker (offline parse only)

@@ -4,7 +4,7 @@ How to build each block, not just name it. Companion to SKILL.md phase 4 and to 
 
 Each entry gives: what the block is, why it earns its place with both audiences, the minimum bar (below it, report the block as "below bar" rather than present), how to write it, the schema that goes with it, and the ways it usually fails.
 
-Two rules apply to every block in this file. Never assert a fact that is not in the vault, on the site, or from the owner: use `{placeholder}` and collect the placeholders as questions. Never mark up anything a human cannot see on the rendered page.
+Two rules apply to every block in this file. Never assert a fact that is not on the site or from the owner: use `{placeholder}` and collect the placeholders as questions. Never mark up anything a human cannot see on the rendered page.
 
 ## Breadcrumb
 

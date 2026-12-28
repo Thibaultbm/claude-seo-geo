@@ -11,10 +11,6 @@ metadata:
 
 Audit a website the way a senior practitioner does: collect verifiable facts first, judge them against a field-tested checklist, benchmark against the competitors that actually rank, and deliver a short list of fixes ordered by impact. The methodology was distilled from 1100+ real agency audits and updated with sourced 2025-2026 evidence on AI search.
 
-## Company knowledge first (Obsidian)
-
-If the working environment contains an Obsidian vault or any local knowledge base (a folder of .md notes, often with a .obsidian directory), read the relevant notes before acting: brand and product facts, target keywords, competitors, and the SEO action log of what was already tried. Ground every recommendation in that context instead of asking the user for facts the vault already holds. At the end of the session, append the actions taken to the vault's SEO action log so the next session starts informed.
-
 ## Why this audit is different
 
 1. Facts before judgment. Every claim in the final report must trace back to something measured (by the bundled script, a browser check, or data the owner provided). Never guess a title length or assume a sitemap exists.
@@ -32,7 +28,7 @@ If the working environment contains an Obsidian vault or any local knowledge bas
 
 ## Inputs to gather
 
-Competitors first, always: before collecting anything, ask the user for up to 5 known competitors and whether you should find them on your own instead (the exact question is Step 0 of seo-competitor-analysis; ask it once, even when the vault lists competitors, and show those as a proposal). The answer feeds the benchmark here and the sitemap gap of seo-competitor-analysis.
+Competitors first, always: before collecting anything, ask the user for up to 5 known competitors and whether you should find them on your own instead (the exact question is Step 0 of seo-competitor-analysis; ask it once, even when the site already names competitors, and show those as a proposal). The answer feeds the benchmark here and the sitemap gap of seo-competitor-analysis.
 
 Then ask only for what is missing; proceed with what exists:
 
@@ -172,6 +168,7 @@ Reassure before you criticize: lead with honest numbered reference points ("this
 | Local visibility, reviews, GBP | seo-local |
 | Low AI citation rate | geo-visibility |
 | No AI traffic measurement | geo-tracking |
+| Leads arrive with no source, forms record neither the page nor the channel, UTM on internal links | seo-lead-attribution |
 
 ## Common mistakes
 

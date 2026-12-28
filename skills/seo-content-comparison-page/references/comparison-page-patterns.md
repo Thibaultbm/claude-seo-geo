@@ -6,7 +6,7 @@ Fill-in wireframes per page family, the criteria-selection method, verdict formu
 
 Do this before looking at who wins each row, otherwise the criteria unconsciously bend toward your strengths.
 
-1. List every dimension a buyer weighs, from sales calls, support tickets, review sites and the objections in the vault.
+1. List every dimension a buyer weighs, from sales calls, support tickets, review sites and the objections buyers raise.
 2. Cut anything a buyer cannot verify or does not care about.
 3. Keep 6 to 12. Below 6 the comparison looks rigged; above 12 nobody reads it.
 4. Order them by how much they influence the decision, not by how you score.
@@ -238,4 +238,4 @@ The manual half of the Phase 4 acceptance test; the scripts cover the rest.
 - [ ] Schema per family, no empty properties, nothing the page does not show (CMP-27)
 - [ ] Comparative advertising rules of the target market checked (CMP-22)
 - [ ] Zero em dashes and en dashes in copy, metadata and schema strings (C-25)
-- [ ] Verification date recorded in the vault, refresh scheduled
+- [ ] Verification date recorded in the change log, refresh scheduled

@@ -1,0 +1,29 @@
+{
+  "skill_name": "seo-lead-attribution",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Add UTMs to all the buttons of our website https://example.com so we know which button brings our clients.",
+      "expected_output": "An answer that separates the buttons: UTM parameters on links outside the site that lead to it, no UTM on internal buttons (subdomains included) because they would replace the real source with the site itself, a data-cta name on those buttons instead, and UTM added at the click for outside tools such as Calendly or Stripe through data-domains. It still delivers the request: the script records the last button and its page in every form submission. It runs or proposes attribution_audit.py, installs attribution.js on every page, and ends with a real test lead opened where the owner reads it.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We receive contact requests by email from our WordPress site (Elementor form) but have no idea if they come from Google, ChatGPT or LinkedIn. Fix it.",
+      "expected_output": "An answer that installs attribution.js on all pages, declares hidden fields in Elementor with the IDs attr_summary, attr_first_source, attr_last_source, attr_form_page and attr_button (undeclared fields may be dropped by the form tool), puts attr_summary in the notification email, wires the consent banner to leadAttribution.grant() instead of switching consent off, gives the UTM list for LinkedIn and emails while explaining that Google and ChatGPT visits are read from the referrer, suggests an optional 'How did you hear about us?' field, and proves it with a test journey and a received test lead.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Most of our leads show up as direct. Our newsletter links look like https://example.com/?utm_source=Newsletter&utm_medium=mail and our Instagram bio has no tag.",
+      "expected_output": "An answer that explains that direct means unknown, tags the Instagram bio (utm_source=instagram, utm_medium=social, a campaign), corrects the newsletter link (lowercase source, medium email rather than mail so that analytics files it in the Email channel, campaign added), checks the links with attribution_audit.py --links including redirects that drop the parameters, keeps the first source and never lets a direct visit erase a known one, and states what stays unknown: apps without referrer, Safari's 7-day limit, visitors who refuse consent. No invented percentage.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Our Next.js site sends the lead form with fetch to our API and we book calls with an embedded Calendly. How do we get the source and the page for both?",
+      "expected_output": "An answer that merges window.leadAttribution.get() into the fetch body, stores the fields on the server (and checks that the validation schema does not remove unknown keys, limits length and escapes values), handles client-side navigation without extra work, and passes utm_source, utm_medium, utm_campaign and utm_content in the Calendly iframe address before it loads, since a page cannot write into an iframe from another domain. It ends with one test lead and one test booking checked in the database and in Calendly.",
+      "files": []
+    }
+  ]
+}

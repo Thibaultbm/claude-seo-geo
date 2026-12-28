@@ -13,10 +13,6 @@ A competitor's sitemap is its content strategy, published in plain text. Every p
 
 It answers the three questions a business owner asks when a competitor seems to be accelerating: what are they publishing, how fast, and which of those pages should we build first.
 
-## Company knowledge first (Obsidian)
-
-If the working environment contains an Obsidian vault or any local knowledge base (a folder of .md notes, often with a .obsidian directory), read it before acting: the competitors already listed, the offer, the markets and languages, past competitor analyses and the SEO action log. Competitors found in the vault are proposed to the user in Step 0, never used without asking. At the end, write the competitor list, the date of the run and the top gaps to the vault's competitor note (enrich the existing note, do not create a duplicate).
-
 ## Hard rules
 
 1. **Ask before running, every time.** No sitemap is read, no search is made, before the user has answered the Step 0 question. This holds when this skill is called from another skill (seo-geo-audit, seo-keyword-research): the question is asked once, at the start of the whole job.
@@ -39,7 +35,7 @@ Three possible answers:
 | A partial list (1 to 4) | Keep them, complete to 5 with Step 1, mark which ones were found. |
 | "Find them" | Run Step 1, show the 5 found with one line of reason each, then continue. |
 
-When the tool supports structured questions (AskUserQuestion in Claude Code), ask it with three options: "I give you my competitors", "Find them on your own", "Both". When the vault already lists competitors, show them in the question as a proposal.
+When the tool supports structured questions (AskUserQuestion in Claude Code), ask it with three options: "I give you my competitors", "Find them on your own", "Both". When the site or the user already names competitors, show them in the question as a proposal.
 
 ## Step 1: find competitors autonomously (only when asked)
 
@@ -48,7 +44,7 @@ Read the client homepage and offer page first: what is sold, to whom, in which l
 1. **Google results on the money queries.** The 5 to 10 queries a buyer types to find this offer (from Search Console when available, otherwise from the offer page and autocomplete). Note who ranks in the top 10, organic and ads.
 2. **AI answers.** Ask ChatGPT, Perplexity and Google AI Mode the buyer questions ("best {category} for {segment}", "alternatives to {client}", "{category} tools in {country}"). The brands they name are the competitors buyers will hear about.
 3. **Review and comparison sites.** G2, Capterra, Trustpilot, the category's "best of" lists, and "{client} alternatives" pages: who sits next to the client.
-4. **The client's own words.** Competitors named on its comparison pages, in sales calls, in the vault.
+4. **The client's own words.** Competitors named on its comparison pages, in sales calls, in past reports.
 
 Rank by overlap of offer and buyer, not by size. Exclude marketplaces, directories, media and generalist giants (they shape the results page but are not beaten with the same pages). Report the 5 chosen and the discarded candidates with the reason, in one table.
 

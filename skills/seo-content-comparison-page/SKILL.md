@@ -13,10 +13,6 @@ The last page a buyer reads before deciding. Someone searching "X vs Y" or "alte
 
 Two rules make or break the category. The comparison must be verifiably true on the day it is published, and it must concede where a competitor genuinely wins. A page that wins every row, or that states last year's facts, is discounted by readers and by models alike.
 
-## Company knowledge first (Obsidian)
-
-If the working environment contains an Obsidian vault or any local knowledge base (a folder of .md notes, often with a .obsidian directory), read it before writing: the real feature set, real pricing, the competitors that actually come up in sales calls, the objections buyers raise, and the segments the business already serves. Comparison pages assert facts about third parties, so unsourced invention is both a credibility and a legal risk. Log the pages produced to the vault's SEO action log, including the date each comparison was verified, since that date drives the refresh cycle.
-
 ## When to use
 
 - Planning, auditing or writing a "X vs Y", "alternatives to X", "best X for Y", comparison hub or segment page.
@@ -175,7 +171,7 @@ Every claim about a third party must be checkable on that third party's own publ
 | Limits and quotas | Their published limits or terms | Inference |
 | Support and SLA | Their published terms | Anecdote |
 | User sentiment | Named review platforms, quoted and linked | Invented complaints |
-| Your own facts | Your product, the vault, the owner | Aspiration |
+| Your own facts | Your product, your site, the owner | Aspiration |
 
 Record, per row, the source URL and the date verified. That log becomes the methodology block (CMP-13) and the input to the refresh cycle. If a fact cannot be verified, write "not published" in the cell: an honest gap reads as rigor, a wrong guess destroys the page. For anything disputable, quote and link the competitor's own words rather than paraphrasing. Client facts nobody confirmed stay `{to confirm}`.
 
@@ -250,7 +246,7 @@ python3 skills/seo-page-sections/scripts/section_audit.py --type comparison http
 python3 skills/seo-geo-audit/scripts/page_benchmark.py --type comparison https://example.com/you-vs-competitor/ {the same competitor URLs}
 ```
 
-The page is done when: no high or critical finding; `comparison_table`, `verdict_block`, `price_in_text`, `faq`, `author_block` and `freshness_signal` (or the segment blocks for `--type audience`) all found; BOLD above zero with the comparison term among the samples; PLACEMENT 60% or more; no `schema_none`, `schema_fields`, `social_placeholder` or `em_dashes`; no block that half the competitors have still missing; word count at or above the competitor median; every CMP manual row checked (sources, competitor-wins row, limitations, legal, verification date logged in the vault). A remaining Fail is either fixed or a written owner decision.
+The page is done when: no high or critical finding; `comparison_table`, `verdict_block`, `price_in_text`, `faq`, `author_block` and `freshness_signal` (or the segment blocks for `--type audience`) all found; BOLD above zero with the comparison term among the samples; PLACEMENT 60% or more; no `schema_none`, `schema_fields`, `social_placeholder` or `em_dashes`; no block that half the competitors have still missing; word count at or above the competitor median; every CMP manual row checked (sources, competitor-wins row, limitations, legal, verification date logged in the change log). A remaining Fail is either fixed or a written owner decision.
 
 ## Maintain, or take it down (CMP-14)
 
@@ -263,7 +259,7 @@ Comparison pages decay faster than any other page type, because they depend on f
 | Your own pricing or feature set changes | Update every comparison page at once |
 | The comparison can no longer be maintained | Retire the page and redirect it, rather than leaving it stale |
 
-Put the verification date on the page and in the vault log. Keep the URL through every refresh (CMP-02).
+Put the verification date on the page and in the site's change log. Keep the URL through every refresh (CMP-02).
 
 ## GEO layer (CMP-04, CMP-07, CMP-08, CMP-12)
 

@@ -13,10 +13,6 @@ A drop is a diagnostic problem, not a content problem. The failure mode of this 
 
 So the order is fixed. Confirm the loss is real, date it, shape it, name the candidate causes, confirm one with a test that could have failed, and only then fix. Every step below produces evidence someone else can check.
 
-## Company knowledge first (Obsidian)
-
-If the working environment contains an Obsidian vault or any local knowledge base (a folder of .md notes, often with a .obsidian directory), read the relevant notes before acting: the SEO action log (what was shipped and when), past incidents, the site's seasonality, migrations, and known technical debt. The action log is the highest-value note in a drop investigation, because it answers "what changed" without waiting for the client. At the end of the session, append the diagnosis, the evidence and the remediation to that log so the next incident starts with a history.
-
 ## When to use this skill
 
 Use it for:
@@ -159,7 +155,7 @@ Hand the confirmed cause to the skill that owns it (table in the "When to use" s
 1. Record the fix date. Recovery is measured from it, not from the drop.
 2. Set the re-measure date honestly: a technical fix needs a recrawl before anything moves, so weeks on a site of any size. Recovery from an update usually waits for the next update; Google's own guidance is that there is nothing to fix in the sense of a penalty, and that broad recoveries often come with later updates (https://developers.google.com/search/docs/appearance/core-updates).
 3. Re-run the same comparison on the same dimension after the fix, so the before and after come from the same instrument.
-4. Write the incident into the vault action log: date, shape, evidence, cause, fix, outcome. The second occurrence of the same cause is diagnosed in minutes if this exists.
+4. Write the incident into the site's change log: date, shape, evidence, cause, fix, outcome. The second occurrence of the same cause is diagnosed in minutes if this exists.
 
 ## Rules and thresholds
 
@@ -174,7 +170,7 @@ Hand the confirmed cause to the skill that owns it (table in the "When to use" s
 | Cause confirmation | Every named cause has a test that could have falsified it | Field rule |
 | Site changes during diagnosis | Frozen until the cause is named | Field rule |
 | Recovery expectation | Weeks after recrawl for technical fixes; next update for update losses | Official (core updates guidance) |
-| Incident record | Written to the vault action log with evidence | Field rule |
+| Incident record | Written to the site's change log with evidence | Field rule |
 
 ## GEO layer
 
@@ -233,7 +229,7 @@ Never deliver a diagnosis without the two numbers that anchor it: clicks lost, a
 | Treating AI Overview losses as recoverable by rewriting | Promises that cannot be kept | Segment it as structural, compete for the citation |
 | Ignoring gainers in the same export | Missing cannibalization entirely | Read gainers against losers |
 | Diagnosing only in Search Console | AI citation and referral losses invisible | Check the AI channel and the prompt panel too |
-| No incident record | The same cause diagnosed from scratch next year | Write it to the vault action log |
+| No incident record | The same cause diagnosed from scratch next year | Write it to the site's change log |
 
 ## Sources
 

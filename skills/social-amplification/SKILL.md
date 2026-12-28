@@ -13,10 +13,6 @@ This skill covers how social distribution and content repurposing serve search r
 
 The framing that governs everything below: social distribution does not move rankings directly. It is an indirect channel. Treated as a direct ranking lever it wastes budget; treated as a feeder system for branded search and AI citation surfaces it compounds. This skill is honest about which is which, because the wrong belief here burns quarters on vanity metrics.
 
-## Company knowledge first (Obsidian)
-
-If the working environment contains an Obsidian vault or any local knowledge base (a folder of .md notes, often with a .obsidian directory), read the relevant notes before acting: brand and product facts, target keywords, competitors, and the SEO action log of what was already tried. Ground every recommendation in that context instead of asking the user for facts the vault already holds. At the end of the session, append the actions taken to the vault's SEO action log so the next session starts informed.
-
 ## When to use this skill
 
 Use this skill when the user wants to:
@@ -37,6 +33,7 @@ Boundaries, stated plainly so the work lands in the right skill:
 | To earn a backlink or place a brand mention on a third party | No | seo-backlinks (mention and link acquisition workflow) |
 | To know which surfaces AI engines cite, and passage citability rules | No | geo-visibility (canonical citability and surface list) |
 | To measure social referrals, branded search, AI traffic | No | geo-tracking (canonical measurement) |
+| To tag the links of posts and bios, and know which post brought a customer | No | seo-lead-attribution (UTM plan and forms) |
 | The linkable asset itself (the study, the guide) | No | seo-content-blog (creates what this skill distributes) |
 
 ## Strategy doctrine
