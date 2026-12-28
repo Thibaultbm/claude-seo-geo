@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.jpg" alt="Claude SEO GEO: SEO and GEO skills for Claude Code" width="100%"></p>
+<p align="center"><img src="assets/banner.jpg" alt="SEO and GEO skills for Claude, free and open source, by Sorank" width="100%"></p>
 
 # Claude SEO GEO
 
