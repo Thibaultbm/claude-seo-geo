@@ -7,15 +7,15 @@ Every skill in this repository is plain markdown that follows the open Agent Ski
 Install as a plugin (recommended):
 
 ```
-/plugin marketplace add Thibaultbm/claude-seo-geo
-/plugin install claude-seo-geo@sorank
+/plugin marketplace add Thibaultbm/seo-geo-aeo
+/plugin install seo-geo-aeo@sorank
 ```
 
 Or copy skills manually:
 
 ```
-git clone --depth 1 https://github.com/Thibaultbm/claude-seo-geo.git
-cp -r claude-seo-geo/skills/* ~/.claude/skills/
+git clone --depth 1 https://github.com/Thibaultbm/seo-geo-aeo.git
+cp -r seo-geo-aeo/skills/* ~/.claude/skills/
 ```
 
 ## Cursor, Codex, Gemini CLI, Cline, Aider and others

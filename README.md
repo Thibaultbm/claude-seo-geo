@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/banner.jpg" alt="SEO and GEO skills for Claude, free and open source, by Sorank" width="100%"></p>
+<p align="center"><img src="assets/banner.jpg" alt="SEO, GEO and AEO skills for Claude and ChatGPT, free and open source, by Sorank" width="100%"></p>
 
-# Claude SEO GEO
+# SEO GEO AEO
 
-**SEO and GEO skills that work like a specification: they audit a page, compare it with the competitors that rank, and build the fix.** Rank in Google and get cited by ChatGPT, Perplexity, Gemini and Google AI Overviews.
+**SEO, GEO and AEO skills for Claude, ChatGPT and any AI agent that work like a specification: they audit a page, compare it with the competitors that rank, and build the fix.** Rank in Google and get cited by ChatGPT, Perplexity, Gemini and Google AI Overviews.
 
 28 skills, 14 zero-dependency scripts, every threshold either measured (with its source) or labeled as a field heuristic from 1100+ real agency audits. Free and open source.
 
@@ -136,24 +136,24 @@ All standard-library Python 3.9+, read only, no API key, no install.
 Claude Code plugin (recommended):
 
 ```
-/plugin marketplace add Thibaultbm/claude-seo-geo
-/plugin install claude-seo-geo@sorank
+/plugin marketplace add Thibaultbm/seo-geo-aeo
+/plugin install seo-geo-aeo@sorank
 ```
 
-With the skills CLI:
+With the skills CLI (asks which agent to install into: Codex from ChatGPT, Claude Code, Cursor, Gemini CLI and others):
 
 ```
-npx skills add Thibaultbm/claude-seo-geo
+npx skills add Thibaultbm/seo-geo-aeo
 ```
 
 Manual copy:
 
 ```
-git clone --depth 1 https://github.com/Thibaultbm/claude-seo-geo.git
-cp -r claude-seo-geo/skills/* ~/.claude/skills/
+git clone --depth 1 https://github.com/Thibaultbm/seo-geo-aeo.git
+cp -r seo-geo-aeo/skills/* ~/.claude/skills/
 ```
 
-The skills are plain markdown in the open Agent Skills format, so they also work in Cursor, Codex, Gemini CLI and any agent that reads instructions from disk. See [AGENTS.md](AGENTS.md).
+The skills are plain markdown in the open Agent Skills format, so they work the same way in Claude, ChatGPT (Codex), Cursor, Gemini CLI and any agent that reads instructions from disk. See [AGENTS.md](AGENTS.md).
 
 ## Quick start
 
@@ -188,6 +188,10 @@ The right skill triggers on its own. For a whole site, start with `seo-geo-audit
 
 No. Google penalizes content with no added value, whoever wrote it. The page skills enforce the safe order: read what ranks (Phase 3), add information gain, source every claim.
 
+### What is the difference between SEO, GEO and AEO?
+
+SEO ranks a page in search engines. AEO (Answer Engine Optimization) and GEO are two names for the same work on AI answers: AEO stresses being the direct answer, GEO being cited by generative engines. The skills cover all three.
+
 ### What is GEO?
 
 Generative Engine Optimization: making a brand and its pages retrievable, quotable and quoted in AI answers (ChatGPT, Perplexity, Google AI Overviews and AI Mode, Claude). Same foundations as SEO, plus passage-level citability, entity consistency and its own measurement.
@@ -219,7 +223,7 @@ One wrong redirect or an overwritten page can cost rankings that took years to b
 ## Repository structure
 
 ```
-claude-seo-geo/
+seo-geo-aeo/
   .claude-plugin/        plugin.json + marketplace.json
   skills/                28 skills (SKILL.md + references/ + evals/ + scripts/)
   docs/
