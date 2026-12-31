@@ -69,6 +69,8 @@ Common requirements C-01 to C-27: skills/seo-geo-audit/references/common-page-sp
 
 Fetch the raw server HTML and audit the clean URL, page 2 and one filter URL in one run:
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 ```
 curl -sL -A "Mozilla/5.0" https://store.com/collections/linen-dresses | grep -c 'href="/products/'
 python3 skills/seo-geo-audit/scripts/seo_audit.py https://store.com/collections/linen-dresses "/collections/linen-dresses?page=2" "/collections/linen-dresses?filter.v.option.color=red"

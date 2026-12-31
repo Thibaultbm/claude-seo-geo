@@ -49,7 +49,9 @@ cp -r seo-geo-aeo/skills/* ~/.claude/skills/
 | seo-internal-linking | Internal links, silos, orphan pages |
 | seo-schema-markup | Structured data that still matters in 2026 |
 | seo-backlinks | Link building, ninja linking, brand mentions |
-| seo-local | Google Business Profile, reviews, local pages |
+| seo-local | Google Business Profile, branch pages, citations, the overall local plan |
+| seo-google-reviews | Get, answer and report Google reviews within Google's rules |
+| seo-city-pages | One page per city served, only where the content is truly local |
 | social-amplification | Repurpose and distribute content to drive branded search and feed AI citation surfaces |
 | youtube-title | YouTube titles that are found and clicked, paired with the thumbnail hook |
 | youtube-description | YouTube descriptions and chapters written from the transcript |

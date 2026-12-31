@@ -47,6 +47,7 @@ Built in three steps, because the most expensive gap is not a missing block, it 
 | collection | A list of products or listings, filters, category URL | matrix 2 | seo-content-collection-page | collection |
 | service | One service sold to one audience, quote or booking CTA | matrix 3 | seo-content-service-page | service |
 | location | One physical establishment, NAP, map | matrix 4 | seo-local | location |
+| city served | "{service} {city}", no establishment there | matrix 4 without rows 2, 3, 4, 11 and 12 | seo-city-pages | location |
 | comparison | "X vs Y", "alternatives to X", "best X for Y" | matrix 5 | seo-content-comparison-page | comparison |
 | audience | "for agencies", "for freelancers", one segment, same product | matrix 6 | seo-content-comparison-page (segment section) | audience |
 | article | Single editorial post, author, date | matrix 7 | seo-content-blog | blog |
@@ -113,6 +114,8 @@ The matrix's universal baseline is covered by C-01, C-02, C-03, C-04, C-15, C-18
 ## Phase 2. Audit the existing page
 
 Run both scripts on every page in scope (for a site-level audit: one page per type and per template, plus home):
+
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
 
 ```
 python3 skills/seo-page-sections/scripts/section_audit.py --type pricing https://example.com/pricing

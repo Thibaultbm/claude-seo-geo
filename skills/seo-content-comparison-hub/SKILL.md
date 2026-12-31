@@ -136,4 +136,6 @@ Sections 3 to 15 sit in one article column with a table of contents of its H2s (
 
 ## Check before publishing
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 Run `python3 skills/seo-content-comparison-hub/scripts/hub_check.py <url or file.html>` on every language version: it compares the count of the H1, the title, the numbered headings, the table rows and the `ItemList`, and checks the FAQPage, the visible date, the disclosure and the dashes. It exits 1 on a high finding.

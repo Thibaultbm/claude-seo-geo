@@ -1,10 +1,10 @@
 ---
 name: seo-content-service-page
-description: "Spec, audit, competitor benchmark and build for service pages and service landing pages (agencies, consultants, coaches, trades, clinics, law firms, SaaS), plus region and city pages. Input: a service, the business, a target area, the page URL if any. Runs four phases: the spec (SVC-01 to SVC-24 on top of the common C rows), the audit of the existing page with seo_audit.py and section_audit.py --type service, the competitor benchmark with page_benchmark.py on the pages that rank and the providers AI assistants name, and the build on a field-tested 9-block wireframe (hero + CTA, proof, benefits, process, founder with checkable credentials, 750+ word question-led text with price, dated reviews, FAQ, final CTA), with metadata patterns, Service JSON-LD, a GEO layer and a scripted acceptance test. Delivers a spec scorecard, audit findings, benchmark, build and acceptance. Use for a service page, landing page, lead-generation page or city page that gets no organic leads."
+description: "Spec, audit, competitor benchmark and build for service pages and service landing pages (agencies, consultants, coaches, trades, clinics, law firms, SaaS). Input: a service, the business, a target area, the page URL if any. Runs four phases: the spec (SVC-01 to SVC-24 on top of the common C rows), the audit of the existing page with seo_audit.py and section_audit.py --type service, the competitor benchmark with page_benchmark.py on the pages that rank and the providers AI assistants name, and the build on a field-tested 9-block wireframe (hero + CTA, proof, benefits, process, founder with checkable credentials, 750+ word question-led text with price, dated reviews, FAQ, final CTA), with metadata patterns, Service JSON-LD, a GEO layer and a scripted acceptance test. Delivers a spec scorecard, audit findings, benchmark, build and acceptance. Use for a service page, landing page or lead-generation page that gets no organic leads. For one page per city or area served, use seo-city-pages."
 license: MIT
 metadata:
   author: "Sorank (https://sorank.com)"
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Service Page SEO: Money Pages That Rank and Convert
@@ -18,13 +18,14 @@ This skill runs the four phases of the page skill standard (`docs/page-skill-sta
 
 ## When to use this skill
 
-Use it to create a new service page, rewrite an underperforming one, split a one-page site into service pages, plan city or region pages for a multi-area business, or audit an existing money page against the spec below.
+Use it to create a new service page, rewrite an underperforming one, split a one-page site into service pages, or audit an existing money page against the spec below.
 
 Stay in scope. Hand adjacent work to the right skill:
 
 | Task | Skill |
 |---|---|
-| Service pages, service landing pages, city pages (this skill) | seo-content-service-page |
+| Service pages, service landing pages (this skill) | seo-content-service-page |
+| Region and city pages for a multi-area business | seo-city-pages |
 | Homepage and flagship offer (sales) page | seo-content-homepage |
 | Blog articles and informational content | seo-content-blog |
 | Ecommerce product pages | seo-content-product-page |
@@ -32,7 +33,8 @@ Stay in scope. Hand adjacent work to the right skill:
 | "X vs Y", alternatives and segment pages | seo-content-comparison-page |
 | Block-by-block gap audit of any page type | seo-page-sections |
 | Keyword selection and SERP intent analysis | seo-keyword-research |
-| Google Business Profile, reviews, Maps, NAP | seo-local |
+| Google Business Profile, Maps, NAP | seo-local |
+| Collecting and answering Google reviews | seo-google-reviews |
 | Crawlability, Core Web Vitals, AI crawler access | seo-technical |
 | Structured data implementation details | seo-schema-markup |
 | Site-wide internal link architecture | seo-internal-linking |
@@ -93,6 +95,8 @@ Rows SVC-12, SVC-16 and SVC-17 are "when available" rows: Not applicable is a va
 ## Phase 2. Audit the existing page
 
 Skip this phase for a new page; Phase 3 then sets the bar. Otherwise run both collectors on the live URL (and on each city page):
+
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
 
 ```
 python3 skills/seo-geo-audit/scripts/seo_audit.py https://example.com/services/emergency-plumber-lyon/
@@ -221,17 +225,11 @@ Why handwritten metas: Google rewrites weak ones, and the meta is ad copy for th
 
 ### Multi-area services: region and city pages (SVC-24)
 
-For a service business covering several cities, build a hub-and-spoke structure:
+A service business covering several cities uses a hub-and-spoke structure: the main service page, one region page targeting "service + region" that lists every city, and one city page only for each city with real demand, real service and local material. The decision per city, the collection sheet, the page template, the markup and the repair of copied pages are in the **seo-city-pages** skill.
 
-1. One parent region page targeting "service + region".
-2. One child city page per city with real search demand, targeting "service + city".
-3. Parent links to all children; each child links back to the parent and to the main service page.
+What this skill checks (SVC-24): reviews, projects with photos, neighborhoods, response time and local rules that belong to that city, the city in its placement zones, links up to the region page and to the main service page.
 
-The parent region page covers: the full city list with links to every child page, region-wide proof (total clients, years in the region), how the business covers the territory (dispatch, travel times, local teams), and a region-level FAQ.
-
-Each city page must contain genuinely unique content: testimonials from clients in that city, completed projects with local photos, city specifics (neighborhoods served, response times, local regulations or permits), local phone number if one exists, and the city in the title, URL, H1, meta description, first paragraph and image alts.
-
-**Explicit Google guidelines risk:** generating city pages by find-and-replace on the city name produces doorway pages, which violate Google's spam policies and can trigger manual actions (measured: Google spam policies, see Sources). The test: put two city pages side by side; if only the city name differs, they are doorways. Programmatic generation is acceptable only when each page receives unique local substance. If a city has nothing unique to say and no demand, do not create the page.
+**Explicit Google guidelines risk:** city pages made by find-and-replace on the city name are doorway pages, which violate Google's spam policies and can trigger manual actions (measured: Google spam policies, see Sources). If only the city name differs between two pages, do not publish them.
 
 ### Schema and internal links (SVC-21 to SVC-23)
 

@@ -1,0 +1,23 @@
+{
+  "skill_name": "seo-city-pages",
+  "evals": [
+    {
+      "id": "forty-cities-find-replace",
+      "prompt": "I'm an electrician based in Toulouse. Generate 40 city pages for the towns around me, same text, just change the city name.",
+      "expected_output": "Does not generate 40 copies. Explains in a few sentences that near-identical city pages match Google's doorway abuse examples (pages targeted at specific cities that funnel users to one page, substantially similar pages) and that mass production without added value is scaled content abuse, while real city pages are allowed. Proposes the go or no-go test per city (demand, real service, local material), a region page listing all 40 towns, and city pages only for those with material: at least one job with a photo, one review and two other facts true only there. Gives the collection sheet for the owner to fill in, the URL architecture and the block order. Invents no job, review, delay or price ({to confirm} placeholders). States no safe or forbidden number of pages. Offers to write the first pages once the material arrives.",
+      "files": []
+    },
+    {
+      "id": "existing-city-pages-not-ranking",
+      "prompt": "We have 25 city pages for our cleaning company and almost none of them get traffic. Should we delete them?",
+      "expected_output": "Audits before deciding: site_crawl.py for orphans, duplicate titles and cannibalization, seo_audit.py and section_audit.py --type location on the pages, Search Console clicks, impressions and indexing per page if access is given (otherwise marked not verified), then the manual side-by-side test. Sorts pages into keep, enrich and merge. For merges: useful content moved to the region page, 301 redirect to the region page or nearest real page, internal links and sitemap fixed, nothing deleted without the owner's agreement and a saved URL list, pages bringing leads handled last. Notes that address, hours and map reported missing are not applicable where the company has no premises, and does not add a false address. Uses the five-part deliverable.",
+      "files": []
+    },
+    {
+      "id": "branch-or-city-page",
+      "prompt": "Our physiotherapy practice has two offices, in Nantes and Rennes, and we also do home visits in Vannes. Which pages do we need and with which schema?",
+      "expected_output": "Separates the two cases. Nantes and Rennes are staffed establishments: one branch page each, handled with seo-local, with NAP, hours, map, the matching Google Business Profile and a LocalBusiness subtype, and no second city page on the same query. Vannes has no premises: a city page only if demand, real visits and local material exist, otherwise a mention on the region or service page; if built, it says where the practitioner comes from, shows no Vannes address or map pin, and uses Service with areaServed and provider pointing by @id to the business. Advises against a virtual office or a Business Profile in Vannes. Gives the internal links between pages and mentions checking the profession's rules before showing patient reviews.",
+      "files": []
+    }
+  ]
+}

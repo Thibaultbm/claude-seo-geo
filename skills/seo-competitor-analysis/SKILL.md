@@ -50,6 +50,8 @@ Rank by overlap of offer and buyer, not by size. Exclude marketplaces, directori
 
 ## Step 2: read every sitemap
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 ```
 python3 skills/seo-competitor-analysis/scripts/competitor_sitemaps.py \
   --site https://client.com \
@@ -84,7 +86,7 @@ Three readings, in this order:
 | glossary, "what is" | Definitions AI assistants quote | seo-content-blog (definition format) |
 | free tool, calculator, template | Links and recurring visits | seo-backlinks (linkable asset), seo-page-sections |
 | integration | "{client} + {tool}" queries | seo-content-service-page, seo-page-sections |
-| location, city | "{service} {city}" queries | seo-local |
+| location, city | "{service} {city}" queries | seo-local (real branch), seo-city-pages (city served) |
 | case study, data study, benchmark | Proof, press and AI citations | seo-content-data-study |
 | blog post, guide | Informational demand | seo-content-blog |
 | category, product | Shopping demand | seo-content-collection-page, seo-content-product-page |

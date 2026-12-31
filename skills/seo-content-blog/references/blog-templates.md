@@ -195,4 +195,6 @@ Every article links to it; it is the page that proves the expertise. Blocks: H1 
 - [ ] No placeholder social link anywhere on the page
 - [ ] Hub: every card has a cover, categories are pages, pagination has URLs
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 Verify with `python3 skills/seo-geo-audit/scripts/seo_audit.py <home> /blog/ /blog/<one-post>/`: the TEMPLATE, BLOG HUB and SOCIAL lines must come back clean.
