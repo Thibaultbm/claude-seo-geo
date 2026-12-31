@@ -54,7 +54,7 @@ Common requirements C-01 to C-28 (title, meta, H1, canonical, images, discovery 
 
 ## Phase 2. Audit the existing pages
 
-Crawl first, then read each city page:
+Run these scripts before any manual download of the pages: they crawl the site, read the sitemap and compare titles on their own. The commands start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so, read the pages directly and mark the rows it covers "Not verifiable": never report a script result that was not produced.
 
 ```
 python3 skills/seo-internal-linking/scripts/site_crawl.py https://example.com --out crawl.json
@@ -109,6 +109,10 @@ Ask the owner for the raw material before writing a line. The collection sheet i
 - Demand and real service, but no material yet: a paragraph on the region page now. The page comes when the first jobs and reviews exist.
 - Anything else: the city is named in the list on the region page, nothing more.
 
+**When the user asks for many pages with the same text** ("40 cities, just change the name"): say no to that version in one sentence, with the reason, then deliver what can be published now, the region page. Do not write the copies "as drafts", and do not write a city page whose local facts are all `{to confirm}`: hand over the collection sheet instead.
+
+**The list of cities comes from the owner or from the site.** Never complete it from a map or from general knowledge to reach the number asked for: a city where nobody goes is a false promise. If the user names five cities and says "etc.", write the five, marked `{to confirm}`, and ask for the rest.
+
 Publish in small groups, starting with the cities that have the most material, and look at Search Console before the next group (field rule). There is no safe or forbidden number of pages: the limit is the material available.
 
 ### Step 2. The architecture
@@ -121,7 +125,7 @@ Publish in small groups, starting with the cities that have the most material, a
                                 other cities: named on the region page, no page
 ```
 
-Keep the URL pattern the site already uses. The region page targets "{service} {region}", lists every city, links to those that have a page, and explains how the area is covered: base, travel times, teams. It must be useful without the city pages.
+Keep the URL pattern the site already uses. The region page targets "{service} {region}", lists every city the owner confirmed, links to those that have a page, and explains how the area is covered: base, travel times, teams. It must be useful without the city pages.
 
 ### Step 3. Write the page
 
