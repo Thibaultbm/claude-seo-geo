@@ -50,6 +50,8 @@ Rank by overlap of offer and buyer, not by size. Exclude marketplaces, directori
 
 ## Step 2: read every sitemap
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 ```
 python3 skills/seo-competitor-analysis/scripts/competitor_sitemaps.py \
   --site https://client.com \

@@ -96,6 +96,8 @@ Rows SVC-12, SVC-16 and SVC-17 are "when available" rows: Not applicable is a va
 
 Skip this phase for a new page; Phase 3 then sets the bar. Otherwise run both collectors on the live URL (and on each city page):
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 ```
 python3 skills/seo-geo-audit/scripts/seo_audit.py https://example.com/services/emergency-plumber-lyon/
 python3 skills/seo-page-sections/scripts/section_audit.py --type service https://example.com/services/emergency-plumber-lyon/

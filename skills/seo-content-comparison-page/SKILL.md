@@ -98,6 +98,8 @@ Skip this phase when no page exists yet; Phase 3 then sets the bar for the build
 1. Inventory first. List every page that already targets a comparison term: Search Console queries containing "vs", "versus", "alternative", "compare", "for {segment}", and a `site:` search. Two URLs for one comparison, or a segment page and the main product page ranking alternately, fail CMP-01 or CMP-29 before any copy is read.
 2. Run the two collectors on each page:
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 ```
 python3 skills/seo-geo-audit/scripts/seo_audit.py https://example.com/you-vs-competitor/ /competitor-alternatives/
 python3 skills/seo-page-sections/scripts/section_audit.py --type comparison https://example.com/you-vs-competitor/

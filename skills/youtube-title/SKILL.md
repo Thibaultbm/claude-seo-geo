@@ -69,6 +69,8 @@ For interview titles, lead with the most remarkable outcome or turning point of 
 4. Recommend the top title, with one alternative for testing. YouTube Studio can test up to three titles or thumbnails against each other on eligible channels ("Test and compare"); when available, test the two best.
 5. Check the chosen title:
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 ```
 python3 skills/youtube-description/scripts/youtube_check.py --title "Online ordering for bakeries: set it up in 4 minutes"
 ```

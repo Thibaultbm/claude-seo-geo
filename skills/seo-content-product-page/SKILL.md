@@ -86,6 +86,8 @@ When no page exists yet, skip to Phase 3: the benchmark sets the bar for the bui
 1. Check the intent first (PDP-01). Search the target query: if the results are guides and listicles, stop and plan a blog post that links to the PDP (see Intent split below).
 2. Fetch the page as crawlers see it, then run the two collectors:
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 ```
 curl -sL -A "Mozilla/5.0" https://store.com/products/ti-stove-2 -o raw.html
 python3 skills/seo-geo-audit/scripts/seo_audit.py https://store.com/products/ti-stove-2

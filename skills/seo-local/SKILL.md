@@ -118,6 +118,8 @@ Short form. Method, templates and the extra rows REV-08 to REV-12: seo-google-re
 
 Run the two scripts on every location page (from the repository root):
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 ```
 python3 skills/seo-geo-audit/scripts/seo_audit.py https://example.com/plumber-lyon/
 python3 skills/seo-page-sections/scripts/section_audit.py --type location https://example.com/plumber-lyon/

@@ -91,6 +91,8 @@ On Linux the binary is `google-chrome` or `chromium`. Convert to JPEG at quality
 
 ## Check
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 ```
 python3 skills/youtube-description/scripts/youtube_check.py --thumbnail thumb.jpg
 ```

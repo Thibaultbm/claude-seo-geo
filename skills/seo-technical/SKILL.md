@@ -63,6 +63,8 @@ Read the `Measurement coverage` block at the end of the report:
 
 Search Console ownership: the collector reads the `google-site-verification` meta tag. **Its absence proves nothing**, because four of the five verification methods (DNS record, HTML file, GA4, GTM) leave no trace in the page. Ask the owner to open the property rather than declaring it unverified. What you do verify from the outside: that the tag, when present, is on the homepage, because removing it later un-verifies the property.
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 For a fast automated first pass, run the bundled audit script from the seo-geo-audit skill (scripts/seo_audit.py), which checks robots.txt AI bot rules, sitemap, and on-page basics. Use its output to direct the manual work below. For the site-wide view (status codes, broken links, redirect chains, internal links to redirects, noindex or canonicalized pages that receive links, sitemap entries that are not indexable), run the crawler from the seo-internal-linking skill: `python3 skills/seo-internal-linking/scripts/site_crawl.py https://example.com --out crawl.json`.
 
 ### Step 1: Read the indexation state

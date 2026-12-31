@@ -115,6 +115,8 @@ The matrix's universal baseline is covered by C-01, C-02, C-03, C-04, C-15, C-18
 
 Run both scripts on every page in scope (for a site-level audit: one page per type and per template, plus home):
 
+**Script paths.** The commands below start from the folder that contains `skills/`. Once installed, that folder is usually elsewhere: `.claude/skills/` in the project, `~/.claude/skills/` for the user, or the plugin folder. Find it from the path of this file and replace `skills/` with it. If a script is missing or not allowed to run, say so and never report a result it did not produce.
+
 ```
 python3 skills/seo-page-sections/scripts/section_audit.py --type pricing https://example.com/pricing
 python3 skills/seo-page-sections/scripts/section_audit.py --type comparison https://example.com/a https://example.com/b
