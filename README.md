@@ -4,11 +4,11 @@
 
 **SEO, GEO and AEO skills for Claude, ChatGPT and any AI agent that work like a specification: they audit a page, compare it with the competitors that rank, and build the fix.** Rank in Google and get cited by ChatGPT, Perplexity, Gemini and Google AI Overviews.
 
-28 skills, 14 zero-dependency scripts, every threshold either measured (with its source) or labeled as a field heuristic from 1100+ real agency audits. Free and open source.
+30 skills, 14 zero-dependency scripts, every threshold either measured (with its source) or labeled as a field heuristic from 1100+ real agency audits. Free and open source.
 
 ## How a page skill works
 
-Every skill that owns a page type (homepage and sales page, service, product, collection, comparison, blog article, local page, and the 21 types of the page sections skill) runs the same four phases, in the same order, with the same deliverable.
+Every skill that owns a page type (homepage and sales page, service, product, collection, comparison, blog article, local page, city page, and the 21 types of the page sections skill) runs the same four phases, in the same order, with the same deliverable.
 
 | Phase | Question | What runs | Output |
 |---|---|---|---|
@@ -74,7 +74,8 @@ The crawl finds what no single-page audit can see (orphans, internal links point
 | [seo-content-comparison-page](skills/seo-content-comparison-page/SKILL.md) | X vs Y, alternatives, best-for lists, customer segment pages |
 | [seo-content-comparison-hub](skills/seo-content-comparison-hub/SKILL.md) | "Best {category}" ranking hubs and tool directories with many items: the ideal structure, section by section (order, role, content, organization), from the H1 with the exact count to the FAQ and the ItemList |
 | [seo-content-blog](skills/seo-content-blog/SKILL.md) | Articles on the 12-element skeleton, plus the page templates: sticky table of contents, author box with photo and social profiles, CTA blocks, blog hub cards with covers |
-| [seo-local](skills/seo-local/SKILL.md) | Local pages and the Google Business Profile, reviews, citations |
+| [seo-local](skills/seo-local/SKILL.md) | The page of each branch and the Google Business Profile, citations, the overall local plan |
+| [seo-city-pages](skills/seo-city-pages/SKILL.md) | One page per city or area served, only where the content is truly local: go or no-go per city, region page, template, side-by-side test, merging of copied pages |
 | [seo-page-sections](skills/seo-page-sections/SKILL.md) | Any other page type (21 in total) and the site-level question "which pages and blocks are missing" |
 
 ### Site skills
@@ -98,6 +99,7 @@ The crawl finds what no single-page audit can see (orphans, internal links point
 | Skill | Use it for |
 |---|---|
 | [seo-backlinks](skills/seo-backlinks/SKILL.md) | Link building, ninja linking, digital PR, unlinked brand mentions |
+| [seo-google-reviews](skills/seo-google-reviews/SKILL.md) | Google reviews: gap with the local leaders, ask routine and messages, reply templates, reporting, with Google's rules first (nothing bought, filtered or rewarded) |
 | [geo-visibility](skills/geo-visibility/SKILL.md) | How each AI engine picks sources, passage citability, the GEO score, entity consistency |
 | [geo-tracking](skills/geo-tracking/SKILL.md) | AI traffic in GA4, monthly prompt panels, share of voice |
 | [seo-lead-attribution](skills/seo-lead-attribution/SKILL.md) | Where each customer comes from: UTM plan for every link and button that leads to the site, a script that writes the source, the landing page, the form page and the button clicked into every form, tagged links to booking and payment tools, a test lead as proof |
@@ -164,6 +166,8 @@ Our blog has no author box, no table of contents and no covers on the hub. Fix t
 Audit https://example.com and tell me what to fix first.
 Our traffic dropped 40% last month. What happened?
 Why does ChatGPT never mention us?
+We have 12 Google reviews and the leader has 240. Build the routine and write the messages.
+We serve 12 cities from one base. Which ones deserve their own page?
 We get leads every week and have no idea where they come from. Add the source and the page to our forms.
 ```
 
@@ -225,7 +229,7 @@ One wrong redirect or an overwritten page can cost rankings that took years to b
 ```
 seo-geo-aeo/
   .claude-plugin/        plugin.json + marketplace.json
-  skills/                28 skills (SKILL.md + references/ + evals/ + scripts/)
+  skills/                30 skills (SKILL.md + references/ + evals/ + scripts/)
   docs/
     page-skill-standard.md   the four-phase standard every page skill follows
   scripts/               validate_skills.py (CI format and style checks)

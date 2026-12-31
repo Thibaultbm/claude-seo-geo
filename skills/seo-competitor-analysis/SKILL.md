@@ -84,7 +84,7 @@ Three readings, in this order:
 | glossary, "what is" | Definitions AI assistants quote | seo-content-blog (definition format) |
 | free tool, calculator, template | Links and recurring visits | seo-backlinks (linkable asset), seo-page-sections |
 | integration | "{client} + {tool}" queries | seo-content-service-page, seo-page-sections |
-| location, city | "{service} {city}" queries | seo-local |
+| location, city | "{service} {city}" queries | seo-local (real branch), seo-city-pages (city served) |
 | case study, data study, benchmark | Proof, press and AI citations | seo-content-data-study |
 | blog post, guide | Informational demand | seo-content-blog |
 | category, product | Shopping demand | seo-content-collection-page, seo-content-product-page |

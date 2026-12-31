@@ -96,7 +96,7 @@ Deep spec: `seo-content-service-page/references/service-page-wireframe.md` (9-bl
 
 ## 4. Location page
 
-Deep spec: `seo-local/references/location-page-template.md`.
+Deep spec: `seo-local/references/location-page-template.md`. City served without an establishment: `seo-city-pages/`.
 
 | # | Block | Level | Why |
 |---|---|---|---|

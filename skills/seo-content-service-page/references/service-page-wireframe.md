@@ -93,7 +93,7 @@ H3: {sales objection as question} -> 2-4 sentence direct answer
 
 ## City page variant (child of a region page, SVC-24)
 
-Use for "service + city" pages under a parent region page. Everything above applies, plus:
+Use for "service + city" pages under a parent region page, once the city has passed the go or no-go test of seo-city-pages (which also holds the full template). Everything above applies, plus:
 
 ```
 Title:  {service keyword} {city} | {brand}

@@ -47,6 +47,7 @@ Built in three steps, because the most expensive gap is not a missing block, it 
 | collection | A list of products or listings, filters, category URL | matrix 2 | seo-content-collection-page | collection |
 | service | One service sold to one audience, quote or booking CTA | matrix 3 | seo-content-service-page | service |
 | location | One physical establishment, NAP, map | matrix 4 | seo-local | location |
+| city served | "{service} {city}", no establishment there | matrix 4 without rows 2, 3, 4, 11 and 12 | seo-city-pages | location |
 | comparison | "X vs Y", "alternatives to X", "best X for Y" | matrix 5 | seo-content-comparison-page | comparison |
 | audience | "for agencies", "for freelancers", one segment, same product | matrix 6 | seo-content-comparison-page (segment section) | audience |
 | article | Single editorial post, author, date | matrix 7 | seo-content-blog | blog |

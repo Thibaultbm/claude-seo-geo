@@ -1,6 +1,6 @@
 # Location Page Template (One Page per Establishment)
 
-Each physical location or branch gets its own page, linked from its Google Business Profile. For full copywriting structure (the 9-block wireframe) and city-page architecture, use the seo-content-service-page skill; this template covers the location-specific layer. Each item is tagged with its spec ID from the Phase 1 tables in SKILL.md.
+Each physical location or branch gets its own page, linked from its Google Business Profile. For a city served without a branch, use seo-city-pages. For the full copywriting structure (the 9-block wireframe), use the seo-content-service-page skill; this template covers the location-specific layer. Each item is tagged with its spec ID from the Phase 1 tables in SKILL.md.
 
 ## Metadata pattern (LOC-01)
 

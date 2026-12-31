@@ -165,7 +165,9 @@ Reassure before you criticize: lead with honest numbered reference points ("this
 | Orphan pages, weak internal links | seo-internal-linking |
 | Missing or invalid structured data, or content visible without its markup (reviews, ratings, product, prices, video, breadcrumb, address, author) | seo-schema-markup |
 | Weak link profile, no brand mentions | seo-backlinks |
-| Local visibility, reviews, GBP | seo-local |
+| Local visibility, Google Business Profile, citations | seo-local |
+| Few, old or unanswered Google reviews | seo-google-reviews |
+| Several cities served without pages, or city pages that are copies | seo-city-pages |
 | Low AI citation rate | geo-visibility |
 | No AI traffic measurement | geo-tracking |
 | Leads arrive with no source, forms record neither the page nor the channel, UTM on internal links | seo-lead-attribution |

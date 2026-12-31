@@ -1,10 +1,10 @@
 ---
 name: seo-local
-description: "Run spec, audit, competitor benchmark and build for local visibility, on the two assets a local business owns: the location page and the Google Business Profile, plus reviews and NAP citations. Spec: LOC, GBP, REV and CIT requirements with IDs. Audit: seo_audit.py and section_audit.py --type location on the page, a manual GBP checklist. Benchmark: the local pack and top organic results for '{service} {city}', their pages via page_benchmark.py, their profiles by hand (categories, review count and velocity, photos, posts). Build: name and category decisions, a 100% complete profile, a review engine with reply templates, NAP consistency, location pages with LocalBusiness schema, multi-location and service-area setups, suspended-listing reinstatement, then a scripted acceptance re-run. Use for GBP, Google Maps, the local pack, 'best [trade] in [city]' AI answers, reviews and star ratings, citations, a business not showing on Maps, or a suspended listing."
+description: "Run spec, audit, competitor benchmark and build for the whole local visibility of a business: its Google Business Profile, the page of each real branch, NAP citations, and the place of reviews and city pages in the plan. Spec: LOC, GBP, REV and CIT requirements with IDs. Audit: seo_audit.py and section_audit.py --type location on the page, a manual GBP checklist. Benchmark: the local pack and top organic results for '{service} {city}', their pages via page_benchmark.py, their profiles by hand. Build: name and category decisions, a 100% complete profile, NAP consistency, branch pages with LocalBusiness schema, multi-location and service-area setups, suspended-listing reinstatement, then a scripted acceptance re-run. Use for GBP, Google Maps, the local pack, 'best [trade] in [city]' AI answers, citations, a business not showing on Maps, or a suspended listing. Only about getting or answering reviews: seo-google-reviews. Only about pages for the cities served: seo-city-pages."
 license: MIT
 metadata:
   author: "Sorank (https://sorank.com)"
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Local SEO: Google Business Profile, Reviews, Citations and Local Pages
@@ -18,15 +18,17 @@ This skill treats two assets as the "pages" it owns, the **location page** on th
 
 ## When to use this skill
 
-Use it to diagnose why a business is invisible in the local pack, set up or complete a Google Business Profile, build a review generation engine, write review replies, plan location pages, structure a multi-city or service-area business, or recover a suspended listing.
+Use it to diagnose why a business is invisible in the local pack, set up or complete a Google Business Profile, plan branch pages, structure a multi-city or service-area business, or recover a suspended listing.
 
 Stay in scope. Hand adjacent work to the right skill:
 
 | Task | Skill |
 |---|---|
-| GBP, reviews, local pack, NAP, location page strategy (this skill) | seo-local |
+| GBP, local pack, NAP, branch pages, overall local plan (this skill) | seo-local |
+| Getting, answering and reporting Google reviews | seo-google-reviews |
+| Pages for the cities served, with no branch there | seo-city-pages |
 | Finding and building citation and directory links | seo-backlinks |
-| Writing service pages and city pages (copy and wireframe) | seo-content-service-page |
+| Writing service pages (copy and wireframe) | seo-content-service-page |
 | LocalBusiness schema implementation details | seo-schema-markup |
 | Block-by-block gap audit of any page type | seo-page-sections |
 | Site crawlability, speed, AI crawler access | seo-technical |
@@ -59,7 +61,7 @@ One page per establishment. Block order and copy: references/location-page-templ
 | LOC-12 | Call to action | Above the fold and after each major section | section_audit "cta" | Shortens the path to a call or booking |
 | LOC-13 | LocalBusiness JSON-LD matching the profile exactly | Most specific schema.org subtype; name, address, telephone, geo, openingHoursSpecification, areaServed, url, image, sameAs; no self-serving aggregateRating unless reviews are shown and eligible | schema_none, schema_fields, jsonld_invalid, manual comparison with GBP | Entity resolution for Google and LLMs |
 | LOC-14 | Links in the local cluster | Linked from the /locations/ index (multi-location), to the services hub and to sibling city pages | section_audit "internal_links", manual | Prevents a set of orphan city pages |
-| LOC-15 | Unique local substance on every city page | A reader of city A can tell in the first paragraph the city B page was not written for them; local reviews, local jobs, neighborhoods, response times | manual | Find-and-replace city pages are doorway pages |
+| LOC-15 | Unique local substance on every city page (full spec: seo-city-pages) | A reader of city A can tell in the first paragraph the city B page was not written for them; local reviews, local jobs, neighborhoods, response times | manual | Find-and-replace city pages are doorway pages |
 | LOC-16 | Extractable local facts | Response time, team, areas, prices, hours stated as plain sentences | manual (server HTML itself: C-21) | Assistants answering "best [trade] in [city]" lift isolated facts |
 | LOC-17 | AI search bots allowed | GPTBot, ClaudeBot, PerplexityBot not blocked | ai_bots_blocked | Removes the page from AI answers |
 | LOC-18 | Parking, access, public transport | Stated when there is a storefront (optional) | manual | Real question, rarely answered, easy differentiation |
@@ -90,14 +92,16 @@ All manual: the profile is checked in the owner's dashboard and on the public li
 
 ### Reviews (REV)
 
+Short form. Method, templates and the extra rows REV-08 to REV-12: seo-google-reviews.
+
 | ID | Requirement | Threshold | Verified by | Why |
 |---|---|---|---|---|
-| REV-01 | Monthly ask target sized from the gap | (leader count minus current count) / 12 + the leader's monthly pace | manual (Phase 3 table) | Closes the gap within a year; if unrealistic, compete on recency, detail and replies |
+| REV-01 | Monthly target sized from the gap, never a staff quota | (leader count minus current count) / 12 + the leader's monthly pace | manual (Phase 3 table) | Closes the gap within a year; if unrealistic, compete on recency, detail and replies |
 | REV-02 | Steady velocity | A few reviews every week, no bursts after silence | manual (review dates) | Bursts look bought to readers and spam filters (field heuristic) |
-| REV-03 | Ask at the peak of satisfaction | Same day, when the job is done and the customer says thanks | manual | Asking days later collapses conversion (field heuristic) |
+| REV-03 | Ask every customer when the job is done | Same day, same message whatever their mood | manual | Asking days later collapses conversion (field heuristic) |
 | REV-04 | One-tap path | Short review link (g.page/...), QR code on invoice or counter, same-day SMS or email | manual | Friction kills the ask |
 | REV-05 | Reply to every review | 100% reply rate, negatives included; specific to the review, never one pasted text | manual | Every future customer and every AI summary reads the replies |
-| REV-06 | Detailed reviews, never scripted | Ask naturally for the service and the city; never write the review for the customer | manual | Customer-written service and city carry the weight; the reply adds a smaller bonus (field heuristic) |
+| REV-06 | The request never says what to write | No keyword, city, rating or employee name requested; the message may recall the job as a fact | manual | Google forbids requesting specific content (measured: Google policy); detail customers add on their own carries the weight (field heuristic) |
 | REV-07 | Zero incentivized, gated, swapped or fake reviews | 0, ever | manual | Google policy and FTC rule (measured): every review or the profile can be wiped |
 
 ### NAP and citations (CIT)
@@ -229,20 +233,13 @@ Then budget about 1h30 of focused work (field heuristic) and fill every field to
 
 ### Step 5: Build the review engine, the number one lever (REV-01 to REV-07)
 
-1. **Ask at the peak of satisfaction**: the moment the job is done, the result is visible, and the customer says thanks. Asking days later collapses the conversion rate (field heuristic).
-2. **Make it one tap**: short review link (g.page/...) on a card, a QR code on the invoice or counter, an SMS or email the same day.
-3. **Aim for steady velocity**, a few reviews every week, rather than bursts. A burst after months of silence looks bought, to readers and to spam filters (field heuristic). Size the target from the gap table: (leader review count minus current count) divided by 12, plus the leader's monthly pace, gives the monthly asks needed to close the gap within a year. If that volume is unrealistic, compete on recency, detail, and reply quality instead.
-4. **Reply to 100% of reviews**, positive and negative. Replies are read by every future customer and ingested by AI assistants summarizing the business (see GEO layer). The reply is written for the next 1000 readers, not for the author. Patterns:
+The full method (ask routine per trade, message and reply templates, reporting, missing reviews) is the seo-google-reviews skill: run it for this step. What the local plan needs from it:
 
-| Review | Reply pattern |
-|---|---|
-| Positive | Thank by name, mention the service and city once where natural, invite back |
-| Negative, legitimate | Acknowledge the facts, state the fix made, move the conversation offline; factual tone, never argue, no public discounts |
-| Suspected fake | State factually that no record of this customer exists, report it through the profile; never accuse the reviewer |
+1. **The target**, computed from the Phase 3 gap table: (leader review count minus current count) divided by 12, plus the leader's monthly pace. If the business does not serve enough customers to reach it, compete on recency and reply quality instead.
+2. **The routine**: every customer asked the same day, with the same one-tap link, at a steady weekly rhythm (field heuristic).
+3. **The replies**: every review answered, negatives included, without private details.
 
-5. **Encourage detail naturally**: when asking, mention the service and the city ("a quick line about the bathroom renovation we did in Croix-Rousse helps others find us"). Detailed reviews mentioning service and city feed both rankings and AI answers. Keyword hierarchy: keywords the customer writes in their own review (service plus city) carry the real weight; putting the service and city in your reply is a smaller bonus on top. Steer the customer toward their own words, never script the review for them (field heuristic from 1100+ agency audits).
-
-**Explicit Google policy risk.** Never pay, discount, or incentivize reviews, never gate (filtering happy customers to Google and unhappy ones to a private form), never review-swap, never post fake reviews. All of these violate Google's review policies and can wipe every review or suspend the profile (measured: Google policy, see Sources); fake or incentivized undisclosed reviews are also illegal in several markets, including under the US FTC rule on consumer reviews (measured: see Sources).
+**Explicit Google policy risk.** No payment, discount or gift for a review, no gating (happy customers to Google, unhappy ones to a private form), no swap, no fake, no request for specific content such as a keyword, the city or an employee's name, and no review quota for staff. All of these violate Google's review policies and can wipe reviews or restrict the profile (measured: Google policy, see Sources); fake or undisclosed incentivized reviews are also illegal in several markets, including under the US FTC rule on consumer reviews (measured: see Sources).
 
 ### Step 6: Post regularly, with honest expectations (GBP-15)
 
@@ -268,7 +265,7 @@ Meta description: {promise} in {city}. {proof}. {call to action}.  (max 160 char
 Then, on the site:
 
 1. One location page per establishment, linked from the matching profile (LOC-02, GBP-11).
-2. City pages for the wider service area: parent region page plus unique child city pages (LOC-15; architecture and anti-doorway rules: seo-content-service-page skill).
+2. City pages for the wider service area: parent region page plus unique child city pages (LOC-15; go or no-go test, architecture and anti-doorway rules: seo-city-pages skill).
 3. General site authority: technical health (seo-technical) and links (seo-backlinks). A site that ranks organically pulls its profile up in the pack.
 
 For multi-location brands:
@@ -318,7 +315,7 @@ A suspension removes the profile from Maps and Search. Follow references/gbp-rei
 | Rule | Threshold | Spec | Evidence level |
 |---|---|---|---|
 | Review reply rate | 100%, negatives included | REV-05 | Field heuristic |
-| Review ask timing | At the peak of satisfaction, same day | REV-03 | Field heuristic |
+| Review ask timing | When the job is done, same day, every customer | REV-03 | Field heuristic |
 | Review velocity | Steady weekly flow beats bursts | REV-02 | Field heuristic |
 | Incentivized, gated, or fake reviews | Zero, ever | REV-07 | Google policy + FTC rule (measured) |
 | Business name | Exact real-world name; additions = ranking gain but suspension risk, user decides informed | GBP-01 | Google guidelines + Whitespark survey (measured) |
@@ -344,7 +341,7 @@ Punctuation, non-negotiable: never leave an em dash (U+2014) or an en dash (U+20
 
 Apply all of the following (the five checks of the GEO pass in the deliverable):
 
-- **Treat review text and owner replies as published content (REV-05, REV-06).** Assistants read and summarize them. Detailed reviews that name the service and the city ("they renovated our bathroom in Croix-Rousse, Lyon") feed answers directly; "great job" feeds nothing. Ask for detail naturally (Step 5), never script reviews.
+- **Treat review text and owner replies as published content (REV-05, REV-06).** Assistants read and summarize them. Detailed reviews that name the service and the city ("they renovated our bathroom in Croix-Rousse, Lyon") feed answers directly; "great job" feeds nothing. Never request that detail or script it (REV-06): recall the job in the message and let the customer write.
 - **Feed the entity, not just the profile (CIT-04).** Local brand mentions in press and city blogs correlate with AI visibility roughly 3 times more strongly than backlinks: 0.664 correlation for brand mentions vs 0.218 for backlinks against AI Overview brand visibility (measured correlation, not causation: ahrefs.com/blog/ai-overview-brand-correlation/).
 - **Keep entity facts identical everywhere (CIT-02, LOC-03).** LLMs cross-check sources the same way Google does; NAP and service-area consistency is what lets a model state facts about the business with confidence (Step 8).
 - **Make the location page self-sufficient and extractable (LOC-06, LOC-16)**: services with prices or ranges, areas served, response times, team, in plain HTML. Passage-level writing rules: geo-visibility skill.
@@ -382,7 +379,7 @@ monitoring set: fixed query set, review velocity vs leaders, profile actions mon
 
 Narrower requests use the same five parts, with the build section focused:
 
-- **Review engine setup**: the ask script (verbal + SMS/email), the short link and QR placement plan, the weekly velocity target based on the competitor gap, and reply templates (positive, negative, fake-suspected).
+- **Reviews only, or city pages only**: use seo-google-reviews or seo-city-pages and their own deliverable.
 - **Suspension**: likely cause, compliance fixes, evidence checklist, and the appeal text, following references/gbp-reinstatement.md.
 - **Location pages**: one page brief per location from references/location-page-template.md, with schema notes for seo-schema-markup.
 - **Monitoring**: the fixed query set from Phase 2, pack positions checked from inside the area, review velocity vs the pack leaders, profile actions (calls, direction requests, site clicks) month over month, and AI mention tracking handed to geo-tracking.
@@ -397,7 +394,7 @@ Narrower requests use the same five parts, with the build section focused:
 | Treating posts as the strategy | Low direct ranking impact; the review gap stays | Reviews and completeness first |
 | Ignoring negative reviews | Future customers and AI assistants read the silence | 100% reply rate, factual tone |
 | Review bursts after silence | Looks bought to readers and filters | Steady weekly ask routine |
-| Incentivized or gated reviews | Google policy violation + legal exposure | Ask everyone, at the peak, no rewards |
+| Incentivized or gated reviews | Google policy violation + legal exposure | Ask everyone, same link, no rewards |
 | Stock photos on the profile | Kills trust, signals a shell listing | Real storefront, team, and job photos |
 | Inconsistent NAP across directories | Erodes entity confidence for Google and LLMs | One canonical format, propagated |
 | Linking the profile to the homepage for every branch | Generic relevance, wasted local signal | Each profile links to its location page |

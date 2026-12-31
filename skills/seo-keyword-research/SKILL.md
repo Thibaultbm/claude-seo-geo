@@ -306,6 +306,7 @@ Example prompt panel rows:
 - seo-content-blog, seo-content-product-page, seo-content-service-page, seo-content-collection-page: build the pages this map calls for.
 - seo-internal-linking: inbound anchors required by the placement matrix.
 - seo-local: the keyword + city pattern in full.
+- seo-city-pages: which cities deserve their own page.
 - geo-visibility: make the mapped pages citable by AI engines (canonical citability rules).
 - geo-tracking: measure the prompt panel monthly (canonical measurement protocol).
 
